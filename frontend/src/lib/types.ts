@@ -151,6 +151,8 @@ export interface IngestFileReport {
   dropped_lines: number;
   with_trace_id: number;
   with_correlation_key: number;
+  /** Services the entries were attributed to, most frequent first. One means the file is that service. */
+  services: string[];
 }
 
 export interface RedactionSummary {
@@ -158,7 +160,24 @@ export interface RedactionSummary {
   entries_affected: number;
   /** Rule name → count, for the "before you send this" list. */
   counts: Record<string, number>;
+  /** Entries redaction changed, capped — paired client-side with the original lines. */
+  examples: NormalizedLogEntry[];
 }
+
+/** `GET /api/ingest/formats` — what the upload UI's pickers offer. */
+export interface IngestOptions {
+  formats: LogFormat[];
+  roles: ServiceRole[];
+  redaction_rules: string[];
+}
+
+/**
+ * Body of `/api/analyses` and `/api/analyses/estimate`: either a bare paste
+ * (`logs`) or labelled files, never both.
+ */
+export type LogsInput =
+  | { logs: string; redaction?: RedactionOptions }
+  | { files: IngestFileIn[]; redaction?: RedactionOptions };
 
 export interface IngestPreview {
   files: IngestFileReport[];
@@ -227,7 +246,7 @@ export interface AnalysisDetail extends Analysis {
   predictions: Prediction[];
 }
 
-/** Cost estimate for a paste, from `POST /api/analyses/estimate`. */
+/** Cost estimate for a log set, from `POST /api/analyses/estimate`. */
 
 export type ModelProvider = "anthropic" | "openai" | "google" | "meta" | "deepseek";
 

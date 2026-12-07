@@ -23,3 +23,6 @@ next-env.d.ts
 .DS_Store
 .vscode/
 .idea/
+
+# Generated sample logs — regenerate with samples/generate_ingest_logs.py --large
+samples/ingest/large/

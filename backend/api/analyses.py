@@ -1,4 +1,4 @@
-"""Analyses — run the agent pipeline against pasted logs, then read results back.
+"""Analyses — run the agent pipeline against pasted or uploaded logs, then read results back.
 
 Phase 1 runs the pipeline inline: `POST /api/analyses` blocks until all four
 agents finish. Phase 3 keeps these routes and moves the run onto Celery, with
@@ -6,6 +6,7 @@ agents finish. Phase 3 keeps these routes and moves the run onto Celery, with
 """
 
 import time
+from datetime import datetime, timezone
 from decimal import Decimal
 from typing import Annotated, Any
 from uuid import UUID
@@ -22,7 +23,7 @@ from core import cost, tokens
 from db.models import Analysis, LogPull, Prediction, Source, User
 from db.session import get_db
 from exceptions import AnalysisNotFound, NoLogLines, PipelineError
-from ingest import ingest_text, to_prompt
+from ingest import to_prompt
 from ingest.limits import MAX_PASTE_LINES
 from schemas.analyses import AnalysisDetailOut, AnalysisOut, AnalyzeRequest
 from schemas.costs import CostEstimateOut, EstimateRequest
@@ -75,6 +76,17 @@ def _record_cost(analysis: Analysis, usage: dict[str, int]) -> None:
     analysis.cost_usd = Decimal(str(round(usd, 6))) if usd is not None else None
 
 
+def _naive_utc(moment: datetime | None) -> datetime | None:
+    """Ingest's aware UTC, as the schema's `timestamp without time zone` stores it.
+
+    Every timestamp column is naive and holds UTC; asyncpg refuses to bind an
+    aware datetime to one rather than guess at the conversion.
+    """
+    if moment is None or moment.tzinfo is None:
+        return moment
+    return moment.astimezone(timezone.utc).replace(tzinfo=None)
+
+
 async def _load(db: AsyncSession, user: User, analysis_id: UUID) -> Analysis:
     analysis = await db.scalar(
         select(Analysis)
@@ -97,7 +109,7 @@ async def estimate_cost(
     from the exact text the agents would be sent — redaction and the
     truncation of an oversized paste included.
     """
-    result = ingest_text(body.logs)
+    result = body.run_ingest()
     if not result.entries:
         raise NoLogLines()
 
@@ -110,7 +122,7 @@ async def estimate_cost(
         cost.price_catalog(estimate),
         log_line_count=result.entry_count,
         dropped_lines=result.dropped_lines,
-        raw_size_bytes=len(body.logs.encode()),
+        raw_size_bytes=body.raw_size_bytes,
         prompt_chars=len(prompt),
     )
 
@@ -121,7 +133,7 @@ async def create_analysis(
     user: Annotated[User, Depends(get_current_user)],
     db: AsyncSession = Depends(get_db),
 ) -> AnalysisDetailOut:
-    result = ingest_text(body.logs)
+    result = body.run_ingest()
     if not result.entries:
         raise NoLogLines()
 
@@ -131,9 +143,9 @@ async def create_analysis(
         source_id=source.id,
         log_count=result.entry_count,
         normalized_logs=result.to_dicts(),
-        raw_size_bytes=len(body.logs.encode()),
-        time_range_start=first,
-        time_range_end=last,
+        raw_size_bytes=body.raw_size_bytes,
+        time_range_start=_naive_utc(first),
+        time_range_end=_naive_utc(last),
     )
     db.add(log_pull)
     await db.flush()

@@ -1,0 +1,467 @@
+ts=2026-08-04T14:50:00.012Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=2ef7d0b1d5d37b4af02595f8da92cfa1 request_id=r-8000 lock_wait_ms=16
+ts=2026-08-04T14:50:01.233Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=830d8cd75b1727325732d9f08d87d854 request_id=r-8001 lock_wait_ms=23
+ts=2026-08-04T14:50:02.232Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=d44d335ee9481dc581c027b9a4e5730b request_id=r-8002 lock_wait_ms=27
+ts=2026-08-04T14:50:03.653Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=e88cc5a656e6e2e8765cf7769504c36a request_id=r-8003 lock_wait_ms=24
+ts=2026-08-04T14:50:05.362Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b3254d1bd29ae3ccb607b171ea59ef51 request_id=r-8004 lock_wait_ms=17
+ts=2026-08-04T14:50:07.148Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=bfafe70d8b292aeaf3f79eb8d5a640b2 request_id=r-8005 lock_wait_ms=28
+ts=2026-08-04T14:50:07.994Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=38c4739293741799ecf905b86b2cf0ac request_id=r-8006 lock_wait_ms=8
+ts=2026-08-04T14:50:09.590Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=712b1a822f95d74698996b8373922ffe request_id=r-8007 lock_wait_ms=9
+ts=2026-08-04T14:50:10.357Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=e6e727d550dbe368d0206c8f4f99491f request_id=r-8008 lock_wait_ms=24
+ts=2026-08-04T14:50:11.855Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=5191b68d53a6f50e317ea4429a1aa421 request_id=r-8009 lock_wait_ms=6
+ts=2026-08-04T14:50:12.716Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=d88b68d9b91d5a528da627e711513f15 request_id=r-8010 lock_wait_ms=27
+ts=2026-08-04T14:50:14.553Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=c33247c302eac1fd853194bf99cbdb62 request_id=r-8011 lock_wait_ms=20
+ts=2026-08-04T14:50:15.453Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=65a04816e4bd15696faba0893d33a82e request_id=r-8012 lock_wait_ms=27
+ts=2026-08-04T14:50:16.550Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=bc8e0ead744744692e7eb14df7eecfb1 request_id=r-8013 lock_wait_ms=23
+ts=2026-08-04T14:50:18.344Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=f07fa5eb571a0487a6c9f332b782021f request_id=r-8014 lock_wait_ms=29
+ts=2026-08-04T14:50:19.107Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=9e58a2a536f770e70fba6fb0fbf05cb5 request_id=r-8015 lock_wait_ms=12
+ts=2026-08-04T14:50:20.166Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=634a3d0c41a71f93433a948c2b52f9a7 request_id=r-8016 lock_wait_ms=23
+ts=2026-08-04T14:50:21.916Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=0d1e99038973fb1ef65565243feb6941 request_id=r-8017 lock_wait_ms=1
+ts=2026-08-04T14:50:23.057Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=4ed4672f6fdcc1ea96c11beac5aa6d65 request_id=r-8018 lock_wait_ms=18
+ts=2026-08-04T14:50:24.876Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=865508ef4629021b6bf68c0cc60f6a0c request_id=r-8019 lock_wait_ms=20
+ts=2026-08-04T14:50:25.798Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=2e5cf814694ba4140f8909f3fd1e0908 request_id=r-8020 lock_wait_ms=5
+ts=2026-08-04T14:50:27.369Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=06ee931bf8162aa36dfd352dee9b1d7d request_id=r-8021 lock_wait_ms=11
+ts=2026-08-04T14:50:28.432Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=478dbc74636d5b28268e1177cde6e9e6 request_id=r-8022 lock_wait_ms=28
+ts=2026-08-04T14:50:29.709Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=6205b009725ffae01a72673164a4b89e request_id=r-8023 lock_wait_ms=13
+ts=2026-08-04T14:50:31.603Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=51144923d6cc2325fcfae7b3ce12e99c request_id=r-8024 lock_wait_ms=29
+ts=2026-08-04T14:50:33.014Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=2c87e06fad64a88113dc81d9ea14a8fb request_id=r-8025 lock_wait_ms=30
+ts=2026-08-04T14:50:34.512Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=bc9abaa7ce866be100946c5b3029752b request_id=r-8026 lock_wait_ms=17
+ts=2026-08-04T14:50:36.017Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=327620f56362dea8982bf8c9ce044abe request_id=r-8027 lock_wait_ms=20
+ts=2026-08-04T14:50:37.881Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=a27b09c935101202b1bdba47fda56a66 request_id=r-8028 lock_wait_ms=10
+ts=2026-08-04T14:50:39.178Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2459ec692df01c32e2f2cef9773f3795 request_id=r-8029 lock_wait_ms=25
+ts=2026-08-04T14:50:40.222Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=989e011f706316fb4ab221becf2ec8ec request_id=r-8030 lock_wait_ms=29
+ts=2026-08-04T14:50:41.876Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=9bac5d987789dcd83e7a03f18ba5b5c7 request_id=r-8031 lock_wait_ms=30
+ts=2026-08-04T14:50:43.284Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=8f3457124b63436af2c150c4263c00da request_id=r-8032 lock_wait_ms=15
+ts=2026-08-04T14:50:45.101Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=86c2726968a2f92bb1ed332682a3e699 request_id=r-8033 lock_wait_ms=18
+ts=2026-08-04T14:50:46.270Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ffd8a990d8e48ab1bda9cdfc5df12544 request_id=r-8034 lock_wait_ms=1
+ts=2026-08-04T14:50:47.940Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=3b5340a6a3a898dab9573dcfd1ae3e1f request_id=r-8035 lock_wait_ms=26
+ts=2026-08-04T14:50:48.814Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=dc0882bb32a5f29ee6a69a366f64a1e8 request_id=r-8036 lock_wait_ms=4
+ts=2026-08-04T14:50:50.278Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=74953290bb1b00e3c74c021330b81a5a request_id=r-8037 lock_wait_ms=25
+ts=2026-08-04T14:50:51.627Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=d4f23ccbe3895d4f3ff9cef346f6c197 request_id=r-8038 lock_wait_ms=25
+ts=2026-08-04T14:50:52.521Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=3d603ef72c14d2ed9d20dd0deff33c01 request_id=r-8039 lock_wait_ms=6
+ts=2026-08-04T14:50:54.001Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=c3d28c716d69dfdfa8a90cdd640bb6af request_id=r-8040 lock_wait_ms=23
+ts=2026-08-04T14:50:55.620Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=85834b89cfe173decd9fd78792d880fb request_id=r-8041 lock_wait_ms=7
+ts=2026-08-04T14:50:57.308Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=0833b8c2a413c379caa1744427bdae3e request_id=r-8042 lock_wait_ms=21
+ts=2026-08-04T14:50:58.018Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=d6c3cc6fe5f2d3bc9c5dc5d771973494 request_id=r-8043 lock_wait_ms=11
+ts=2026-08-04T14:50:58.912Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=4a289b645d5c03322c82c6fe2c35f9dc request_id=r-8044 lock_wait_ms=18
+ts=2026-08-04T14:50:59.802Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=1d724ea1f8089a36abe7ad857fd9c155 request_id=r-8045 lock_wait_ms=2
+ts=2026-08-04T14:51:00.836Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=07e0cf740b2b877289125842ab177cbe request_id=r-8046 lock_wait_ms=10
+ts=2026-08-04T14:51:02.391Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2beae6c8f1f0cdbf5c34270f0814b363 request_id=r-8047 lock_wait_ms=14
+ts=2026-08-04T14:51:03.920Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b9a24ca6de29e435d836392b0020074b request_id=r-8048 lock_wait_ms=3
+ts=2026-08-04T14:51:05.552Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=bb2c32e7d52d129919e63c3abbaae9c8 request_id=r-8049 lock_wait_ms=1
+ts=2026-08-04T14:51:06.463Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=e40c7350c8f2d26138180ceddb2f4bb5 request_id=r-8050 lock_wait_ms=26
+ts=2026-08-04T14:51:07.558Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=32fc180f67fe8e50f36b0549a0786fd9 request_id=r-8051 lock_wait_ms=20
+ts=2026-08-04T14:51:09.234Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2c0db800d93301fd0f9b6745819dde3d request_id=r-8052 lock_wait_ms=10
+ts=2026-08-04T14:51:10.862Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=4f2e3a2974742f8d79cfc04a65b1bae3 request_id=r-8053 lock_wait_ms=17
+ts=2026-08-04T14:51:12.169Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=c361f66cb4442912cbcafa58c028fa6f request_id=r-8054 lock_wait_ms=18
+ts=2026-08-04T14:51:13.224Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=0eefa6077d239dc9218e762700f88d95 request_id=r-8055 lock_wait_ms=25
+ts=2026-08-04T14:51:14.725Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=62d1fa610a94fc96ce4ffb0dff860010 request_id=r-8056 lock_wait_ms=29
+ts=2026-08-04T14:51:15.451Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=273885f8a71bb9d037f94239c7cc225a request_id=r-8057 lock_wait_ms=30
+ts=2026-08-04T14:51:16.247Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=ec1c5ca1a695e12eef819d06a19bf6b8 request_id=r-8058 lock_wait_ms=9
+ts=2026-08-04T14:51:17.793Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=be6e4fdbbf47103630038c0b574e8332 request_id=r-8059 lock_wait_ms=30
+ts=2026-08-04T14:51:19.417Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=d9e12c3f1a6be5829722fcca6366e2c4 request_id=r-8060 lock_wait_ms=9
+ts=2026-08-04T14:51:20.243Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=48837747c741eee6f567b639903fa520 request_id=r-8061 lock_wait_ms=13
+ts=2026-08-04T14:51:21.972Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=d866f424ee958ed9c7e94fcda73083b1 request_id=r-8062 lock_wait_ms=17
+ts=2026-08-04T14:51:23.405Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=92b9bfffad85664a31638663d87dcbfc request_id=r-8063 lock_wait_ms=1
+ts=2026-08-04T14:51:24.821Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=e225a3921bd763be3cf2a0e5052625e9 request_id=r-8064 lock_wait_ms=22
+ts=2026-08-04T14:51:25.961Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=60f304a6f002aecb969f9dc228f0e0b7 request_id=r-8065 lock_wait_ms=20
+ts=2026-08-04T14:51:27.207Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=aa492d4ba0a978f55d932a9578e97466 request_id=r-8066 lock_wait_ms=21
+ts=2026-08-04T14:51:28.413Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=e3afc0a8b7f6ac10445ce9e3e28502bb request_id=r-8067 lock_wait_ms=17
+ts=2026-08-04T14:51:29.541Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=0dfc9c2c14427e92d94799d209db934f request_id=r-8068 lock_wait_ms=6
+ts=2026-08-04T14:51:30.829Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=a8ab0d1fa9deccf78acd7bb2550e8218 request_id=r-8069 lock_wait_ms=1
+ts=2026-08-04T14:51:31.873Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=3311c8c58923bb72861f0b5178645c78 request_id=r-8070 lock_wait_ms=20
+ts=2026-08-04T14:51:32.922Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=df17a2daae450e193307b70ad73cc026 request_id=r-8071 lock_wait_ms=20
+ts=2026-08-04T14:51:34.301Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=1b6a6a91a38e7641b8a9e71879be5dee request_id=r-8072 lock_wait_ms=25
+ts=2026-08-04T14:51:36.190Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=44f0d94d64e747b4223d1e545e94dc14 request_id=r-8073 lock_wait_ms=14
+ts=2026-08-04T14:51:37.522Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b0302e9e22f1d801c396f7f62eee975b request_id=r-8074 lock_wait_ms=29
+ts=2026-08-04T14:51:38.992Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=c66933f339dc68fe03e8d7551e532242 request_id=r-8075 lock_wait_ms=4
+ts=2026-08-04T14:51:40.582Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2d6a8e7d849b5bfd2029ad2c2aad4af0 request_id=r-8076 lock_wait_ms=26
+ts=2026-08-04T14:51:41.370Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=e0d2c6c32f646f4e8949088ee320009e request_id=r-8077 lock_wait_ms=2
+ts=2026-08-04T14:51:42.181Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=854d2fbe74acbad39a1c97754ba15c31 request_id=r-8078 lock_wait_ms=6
+ts=2026-08-04T14:51:43.034Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=3cd3e181fecf3578bd9e817fa116c983 request_id=r-8079 lock_wait_ms=10
+ts=2026-08-04T14:51:44.568Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b49cc74a4c32f3ab0a3f6ae5106ee57a request_id=r-8080 lock_wait_ms=12
+ts=2026-08-04T14:51:45.643Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ff336173dc9faf2daf6a491c9a4476ad request_id=r-8081 lock_wait_ms=30
+ts=2026-08-04T14:51:46.934Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=e29f11a148675748734584b076f9b0dc request_id=r-8082 lock_wait_ms=28
+ts=2026-08-04T14:51:48.267Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ef3dcc9a7ea64ed1cb8b7ba2ec130873 request_id=r-8083 lock_wait_ms=3
+ts=2026-08-04T14:51:48.976Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=3e6f47155d202331618c202b07466c2d request_id=r-8084 lock_wait_ms=1
+ts=2026-08-04T14:51:49.926Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=0c44c8c97d55a7237f94fa31dbbea113 request_id=r-8085 lock_wait_ms=29
+ts=2026-08-04T14:51:51.150Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=401ea1c41b6480cd9a08ea8421f02637 request_id=r-8086 lock_wait_ms=15
+ts=2026-08-04T14:51:52.382Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=07cb3ba294b6a5fa62980487306e0e25 request_id=r-8087 lock_wait_ms=18
+ts=2026-08-04T14:51:54.043Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=acb3d64cb8a9dd7d7e9c6966741e28e4 request_id=r-8088 lock_wait_ms=22
+ts=2026-08-04T14:51:55.924Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=8369a3f29e099c46a8d06c7452a80c86 request_id=r-8089 lock_wait_ms=5
+ts=2026-08-04T14:51:57.054Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=6057b03e160979026f4a20f0d12adae6 request_id=r-8090 lock_wait_ms=29
+ts=2026-08-04T14:51:58.764Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=83029ee7038d2b166a6d0b90475c73f5 request_id=r-8091 lock_wait_ms=13
+ts=2026-08-04T14:51:59.624Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=0924db2ce3076b2bda804708817cf8f6 request_id=r-8092 lock_wait_ms=6
+ts=2026-08-04T14:52:00.673Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=77d8bd7a5271978ff3234c2dc61b75d4 request_id=r-8093 lock_wait_ms=21
+ts=2026-08-04T14:52:02.027Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=144e748ded79ef46ed2339e8e259da17 request_id=r-8094 lock_wait_ms=10
+ts=2026-08-04T14:52:02.921Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=93f160ec833843383ea9da7dfc861bd7 request_id=r-8095 lock_wait_ms=27
+ts=2026-08-04T14:52:03.672Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=30e657ff9f225ed90d54a780aec1d8db request_id=r-8096 lock_wait_ms=14
+ts=2026-08-04T14:52:04.488Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=3c72b7a3ff262937277e0e6467d43fd9 request_id=r-8097 lock_wait_ms=2
+ts=2026-08-04T14:52:05.716Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=5723b9e46b28835050dbb45a8591e48a request_id=r-8098 lock_wait_ms=30
+ts=2026-08-04T14:52:07.004Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=3b90148acd24b36e4e77a2f73c45d097 request_id=r-8099 lock_wait_ms=25
+ts=2026-08-04T14:52:08.075Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=330cd3c86e5ca0c98c2d7a3f49a1f0df request_id=r-8100 lock_wait_ms=6
+ts=2026-08-04T14:52:09.109Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=a5f11d13fb4ab50aee6b910880bd3c05 request_id=r-8101 lock_wait_ms=24
+ts=2026-08-04T14:52:10.359Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=5fab176385bc6313f089b12ee351e56f request_id=r-8102 lock_wait_ms=10
+ts=2026-08-04T14:52:11.917Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=e7b69a03e89bc38296c5a9ac7246cc5c request_id=r-8103 lock_wait_ms=1
+ts=2026-08-04T14:52:12.827Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=e44e313a2e981a39f3b348a900b970fd request_id=r-8104 lock_wait_ms=10
+ts=2026-08-04T14:52:13.796Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=b705b32287800736a9372241e750962c request_id=r-8105 lock_wait_ms=24
+ts=2026-08-04T14:52:14.643Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=8c355cf1212e9dcdc82f9383c86a8b92 request_id=r-8106 lock_wait_ms=25
+ts=2026-08-04T14:52:16.323Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=ef69b34c98f4b0f01c3b914685eeacc5 request_id=r-8107 lock_wait_ms=5
+ts=2026-08-04T14:52:17.043Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=653382c1b9b8ccf742c284927086275a request_id=r-8108 lock_wait_ms=21
+ts=2026-08-04T14:52:18.401Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=d5a0c2571112a2db08fd2eab126a30a9 request_id=r-8109 lock_wait_ms=9
+ts=2026-08-04T14:52:19.505Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=6842ea9f2b0341df02b1ed72816c29c3 request_id=r-8110 lock_wait_ms=3
+ts=2026-08-04T14:52:20.613Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=bd5062c40c82cbdd770be61dc4f9605a request_id=r-8111 lock_wait_ms=29
+ts=2026-08-04T14:52:21.831Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=f86bcfc7cd79800fa2a9e3c923a1f639 request_id=r-8112 lock_wait_ms=27
+ts=2026-08-04T14:52:23.673Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=e7ccc991f28abaee1c62f9113b92dfc1 request_id=r-8113 lock_wait_ms=22
+ts=2026-08-04T14:52:24.788Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=da2afd5a234a19e66545ab312e867466 request_id=r-8114 lock_wait_ms=28
+ts=2026-08-04T14:52:26.389Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=d62ea8ff13c57237a8575bda60a43ecf request_id=r-8115 lock_wait_ms=4
+ts=2026-08-04T14:52:27.948Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=a40b1586b2c7a376e35406722eadd3a8 request_id=r-8116 lock_wait_ms=13
+ts=2026-08-04T14:52:29.526Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=31aa494546e84a5a044685efc5a3aff7 request_id=r-8117 lock_wait_ms=11
+ts=2026-08-04T14:52:31.294Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=1ac59fb8ab1dbcaadcb8e38f030b8f8e request_id=r-8118 lock_wait_ms=27
+ts=2026-08-04T14:52:32.406Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ae2af763c22f696cbec86da55035cc5b request_id=r-8119 lock_wait_ms=29
+ts=2026-08-04T14:52:33.405Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=eb71b4155152924992eff08ccb701f59 request_id=r-8120 lock_wait_ms=27
+ts=2026-08-04T14:52:34.928Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b35a8b3181d87014f780ff798aea1467 request_id=r-8121 lock_wait_ms=28
+ts=2026-08-04T14:52:36.444Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=2c0eb75602958e0a8f17850ba5ecc18e request_id=r-8122 lock_wait_ms=25
+ts=2026-08-04T14:52:37.860Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=61d1bd419643c3a804091d4eef230a02 request_id=r-8123 lock_wait_ms=22
+ts=2026-08-04T14:52:38.880Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=4f2866e8b8ff4c93e6bde91c647dc1a9 request_id=r-8124 lock_wait_ms=14
+ts=2026-08-04T14:52:40.394Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=3ba11ace9e3b70b907bf4f22e6701e6a request_id=r-8125 lock_wait_ms=17
+ts=2026-08-04T14:52:41.176Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=4d7e01717b914e315c65a273edd57fab request_id=r-8126 lock_wait_ms=28
+ts=2026-08-04T14:52:42.895Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=30d010903e019819c95d562862637d65 request_id=r-8127 lock_wait_ms=2
+ts=2026-08-04T14:52:43.846Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b6206e056b6f7460bda1ae8d61140053 request_id=r-8128 lock_wait_ms=4
+ts=2026-08-04T14:52:45.483Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=0cc0884b99feb8a8ec4a660186a8c94d request_id=r-8129 lock_wait_ms=3
+ts=2026-08-04T14:52:47.184Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=baf972d74c3152b17bca0f3e124d6295 request_id=r-8130 lock_wait_ms=13
+ts=2026-08-04T14:52:48.640Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=269957335ee69f890f65e5c72551a3d4 request_id=r-8131 lock_wait_ms=20
+ts=2026-08-04T14:52:50.028Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ee27e307d7a092ea013ecc47412234c0 request_id=r-8132 lock_wait_ms=13
+ts=2026-08-04T14:52:51.264Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=157a5370ea9122c8958a05534332a5b0 request_id=r-8133 lock_wait_ms=20
+ts=2026-08-04T14:52:52.092Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=e5bf2ae5bc07db0a25cadce39c0e544f request_id=r-8134 lock_wait_ms=5
+ts=2026-08-04T14:52:52.817Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=333a85bc4504b0abe4d973c4c43aae5a request_id=r-8135 lock_wait_ms=1
+ts=2026-08-04T14:52:54.669Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=2a83bf307acb4a553aae1ca02b963390 request_id=r-8136 lock_wait_ms=6
+ts=2026-08-04T14:52:55.576Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=4b07afa516f9d72ce776d3f4b0cb1988 request_id=r-8137 lock_wait_ms=14
+ts=2026-08-04T14:52:56.723Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=9b282f2acda296a5496f49cd2a469a94 request_id=r-8138 lock_wait_ms=20
+ts=2026-08-04T14:52:58.584Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ef991e6969b061d6db51a00429b7e2a0 request_id=r-8139 lock_wait_ms=8
+ts=2026-08-04T14:53:00.185Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=adde3517da4df62d49b59e74e12f1194 request_id=r-8140 lock_wait_ms=4
+ts=2026-08-04T14:53:01.507Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=6cc30aafc998fc42e6593870958c9e83 request_id=r-8141 lock_wait_ms=16
+ts=2026-08-04T14:53:02.646Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=99c05a50ab055b7c788ad4fa1f2cd8ab request_id=r-8142 lock_wait_ms=5
+ts=2026-08-04T14:53:03.802Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=a9b528bcb3436e6459b291512d550144 request_id=r-8143 lock_wait_ms=27
+ts=2026-08-04T14:53:04.748Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=db47285164aff0bde4b9d4fdbbdb0235 request_id=r-8144 lock_wait_ms=3
+ts=2026-08-04T14:53:06.167Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=737e32c69252e02f55961296bfd9bba6 request_id=r-8145 lock_wait_ms=26
+ts=2026-08-04T14:53:07.462Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=383fcf7bdfa9caae2cf99d50c4fba115 request_id=r-8146 lock_wait_ms=28
+ts=2026-08-04T14:53:08.418Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=22e180bd9a330782a9379c3f403ca6e5 request_id=r-8147 lock_wait_ms=1
+ts=2026-08-04T14:53:10.290Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=59ff4871974dc76db79b04b2f71cf86e request_id=r-8148 lock_wait_ms=22
+ts=2026-08-04T14:53:11.020Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=2f83043c8a9273c5a98f8af48fb73756 request_id=r-8149 lock_wait_ms=1
+ts=2026-08-04T14:53:12.767Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=608fa5709445a8b6ae1eee6162543069 request_id=r-8150 lock_wait_ms=14
+ts=2026-08-04T14:53:13.648Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=76f1857e4a6e573054521ab0a1860ff3 request_id=r-8151 lock_wait_ms=12
+ts=2026-08-04T14:53:14.478Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=694336cfbf1d76cb92a30eff21aab7b7 request_id=r-8152 lock_wait_ms=20
+ts=2026-08-04T14:53:15.368Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=aa4de313433525d0c7d4c974649718d1 request_id=r-8153 lock_wait_ms=13
+ts=2026-08-04T14:53:16.142Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=83a5ac224327d45e6f2837b1c3992a9b request_id=r-8154 lock_wait_ms=16
+ts=2026-08-04T14:53:17.942Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=6518b1230214aa715f9f26fc741c335f request_id=r-8155 lock_wait_ms=4
+ts=2026-08-04T14:53:19.660Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2504a071a8aa7fbe4d85ff01ee6f09bf request_id=r-8156 lock_wait_ms=3
+ts=2026-08-04T14:53:20.756Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=0e9405c5db7c342fb5e3cefb5825a3e8 request_id=r-8157 lock_wait_ms=10
+ts=2026-08-04T14:53:21.980Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c2b36588beb3fe3762b2567e90034547 request_id=r-8158 lock_wait_ms=18
+ts=2026-08-04T14:53:23.399Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=3f75ac3db31e57251c023917dce739df request_id=r-8159 lock_wait_ms=18
+ts=2026-08-04T14:53:24.560Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=49fab719b52b6952d5017a73af151f77 request_id=r-8160 lock_wait_ms=14
+ts=2026-08-04T14:53:26.095Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=4176b7170f914731a38b32d6307cc103 request_id=r-8161 lock_wait_ms=2
+ts=2026-08-04T14:53:27.462Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=27e9e3560aa7109b69ab4491d8e7d46c request_id=r-8162 lock_wait_ms=18
+ts=2026-08-04T14:53:28.425Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=d75ff186ed98dc2c872852145399e61c request_id=r-8163 lock_wait_ms=4
+ts=2026-08-04T14:53:29.332Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=2f9ad2ddcb548a2995f941a96d8f2719 request_id=r-8164 lock_wait_ms=19
+ts=2026-08-04T14:53:30.999Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=cde75b4fe214759eb16879b1030df6b0 request_id=r-8165 lock_wait_ms=16
+ts=2026-08-04T14:53:32.269Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=f402386b62b0e268a3ffbbf189a08d43 request_id=r-8166 lock_wait_ms=22
+ts=2026-08-04T14:53:33.087Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=af3f582fc72d9bd2765ea61868a5b58b request_id=r-8167 lock_wait_ms=24
+ts=2026-08-04T14:53:34.102Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=02e9808942a6d868f2fea06f58b0182c request_id=r-8168 lock_wait_ms=9
+ts=2026-08-04T14:53:35.081Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2fb99a017756d762adb763f941fe24d4 request_id=r-8169 lock_wait_ms=28
+ts=2026-08-04T14:53:36.704Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=814c0f6a3378bee38fb4ee1c246de60e request_id=r-8170 lock_wait_ms=16
+ts=2026-08-04T14:53:38.248Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=ab2d9ccdeab38bac559d16b2b08bb10d request_id=r-8171 lock_wait_ms=27
+ts=2026-08-04T14:53:39.729Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=be7a941883f9a76db820466c94ea00af request_id=r-8172 lock_wait_ms=26
+ts=2026-08-04T14:53:41.316Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=de8f7987aa878ce5df6aa08f9a5e9a1b request_id=r-8173 lock_wait_ms=11
+ts=2026-08-04T14:53:42.446Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=337028f3d519b7d7e3b538b5af56f53f request_id=r-8174 lock_wait_ms=26
+ts=2026-08-04T14:53:43.836Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=df49693545bbea8a11dc48e1a9acdb88 request_id=r-8175 lock_wait_ms=23
+ts=2026-08-04T14:53:44.738Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=bbddaccb9e76332d22ae4d76b736e75b request_id=r-8176 lock_wait_ms=19
+ts=2026-08-04T14:53:45.507Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=30538bf0ed162190114d0e04915ae139 request_id=r-8177 lock_wait_ms=3
+ts=2026-08-04T14:53:46.315Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=d9cd792e1eac931617d573a084ef7f73 request_id=r-8178 lock_wait_ms=1
+ts=2026-08-04T14:53:47.341Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=35606be5984400fb464ef2ebb3750b7f request_id=r-8179 lock_wait_ms=2
+ts=2026-08-04T14:53:48.437Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=d473380c949a4ce14c37e5f1bbd635e1 request_id=r-8180 lock_wait_ms=19
+ts=2026-08-04T14:53:49.462Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=c8dd8a1d735fde00ccfd30d07ce4434d request_id=r-8181 lock_wait_ms=24
+ts=2026-08-04T14:53:51.331Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=f614fbbb02f4f7015da422a2a64b2c67 request_id=r-8182 lock_wait_ms=8
+ts=2026-08-04T14:53:52.152Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=16ef73c3e0a2bddab49153c009aae77c request_id=r-8183 lock_wait_ms=20
+ts=2026-08-04T14:53:53.887Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ce23b655e293ea6dad6e3137ff329f63 request_id=r-8184 lock_wait_ms=27
+ts=2026-08-04T14:53:54.910Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=9f83eb61678291d122aebc554233d3d1 request_id=r-8185 lock_wait_ms=24
+ts=2026-08-04T14:53:56.080Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=8f31a25c77dd1794bf573465d93b20a2 request_id=r-8186 lock_wait_ms=25
+ts=2026-08-04T14:53:57.976Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=6bf3f5b99ca2e84ab31a593839d6c875 request_id=r-8187 lock_wait_ms=19
+ts=2026-08-04T14:53:59.317Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=0eaab600aef1598ef55c0f83853e3f93 request_id=r-8188 lock_wait_ms=11
+ts=2026-08-04T14:54:01.049Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=0da6542bd127675c8baab62e207aeb0e request_id=r-8189 lock_wait_ms=2
+ts=2026-08-04T14:54:02.307Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=df097f71caa7d65e0ee23887f702c2d5 request_id=r-8190 lock_wait_ms=10
+ts=2026-08-04T14:54:03.332Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=28d89d74c0049bb9a63149a8f31c9c55 request_id=r-8191 lock_wait_ms=30
+ts=2026-08-04T14:54:05.004Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=771d818a86f8a0c8bdd9881ef5d8fc82 request_id=r-8192 lock_wait_ms=16
+ts=2026-08-04T14:54:06.243Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=d739fb68d4741b835216adf51029d894 request_id=r-8193 lock_wait_ms=20
+ts=2026-08-04T14:54:06.969Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=02d5e171dfa76b5496ee9e3299593a41 request_id=r-8194 lock_wait_ms=3
+ts=2026-08-04T14:54:08.849Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=d7bda21f4b5fc360b351dc572889e5e4 request_id=r-8195 lock_wait_ms=26
+ts=2026-08-04T14:54:10.306Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=1fe172dd7e6d9a715e1ead10eafc9e90 request_id=r-8196 lock_wait_ms=8
+ts=2026-08-04T14:54:11.162Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=764666a4ba966de8e9d1663e6ee7fe7e request_id=r-8197 lock_wait_ms=25
+ts=2026-08-04T14:54:11.909Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=eab9a107bf15b6436c3158bc69bf2a7a request_id=r-8198 lock_wait_ms=17
+ts=2026-08-04T14:54:13.175Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c4e97db35b67ab233b8b75c398be55b6 request_id=r-8199 lock_wait_ms=22
+ts=2026-08-04T14:54:14.229Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=8ea1de79fe244de8537f994e093a5668 request_id=r-8200 lock_wait_ms=23
+ts=2026-08-04T14:54:15.009Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=9b2f10a4f848a5e787f9948fd4fdb9b4 request_id=r-8201 lock_wait_ms=16
+ts=2026-08-04T14:54:15.992Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=2c19aef38627b40f8ddbaf2b4b24c05d request_id=r-8202 lock_wait_ms=14
+ts=2026-08-04T14:54:17.027Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=a7b1a80cf5e727cb19b3be9d64f1c3aa request_id=r-8203 lock_wait_ms=15
+ts=2026-08-04T14:54:17.834Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=b9650d982cb370b8ecbe63bcc8c23d33 request_id=r-8204 lock_wait_ms=21
+ts=2026-08-04T14:54:19.207Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=7dcad28af1442050082268e3359c41bd request_id=r-8205 lock_wait_ms=28
+ts=2026-08-04T14:54:20.622Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2cf892a58f13bdcce1e19f1da580d9d9 request_id=r-8206 lock_wait_ms=24
+ts=2026-08-04T14:54:21.835Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=b2c17f4b4cd45f5ac27fca44bd63cb36 request_id=r-8207 lock_wait_ms=22
+ts=2026-08-04T14:54:22.693Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c91c761a7bdae4b4db0e66454653a816 request_id=r-8208 lock_wait_ms=20
+ts=2026-08-04T14:54:23.433Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=0e2f1d95243e9282ea689b29436f7589 request_id=r-8209 lock_wait_ms=10
+ts=2026-08-04T14:54:25.113Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=014d47597e9e3e856a8c3f5dd3df9ea2 request_id=r-8210 lock_wait_ms=1
+ts=2026-08-04T14:54:25.909Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=cda3c04397e31b783bd23980185daaef request_id=r-8211 lock_wait_ms=30
+ts=2026-08-04T14:54:27.365Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=001cd7ad3a2d7c8c6962363b1113d825 request_id=r-8212 lock_wait_ms=8
+ts=2026-08-04T14:54:29.242Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=add2f0265e43383914b13156e7ca94d0 request_id=r-8213 lock_wait_ms=4
+ts=2026-08-04T14:54:30.827Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=aa942ce15d3fdc7db2a79755d97de8da request_id=r-8214 lock_wait_ms=14
+ts=2026-08-04T14:54:31.674Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=ed108ebd91a81a32ad2a87a82dec12a7 request_id=r-8215 lock_wait_ms=15
+ts=2026-08-04T14:54:33.434Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=33dc038013d788e32a84e12c8dc7a7e1 request_id=r-8216 lock_wait_ms=22
+ts=2026-08-04T14:54:35.199Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=ddbd5585b94f3ecb55a9a73da5b14121 request_id=r-8217 lock_wait_ms=26
+ts=2026-08-04T14:54:36.772Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=98eb742aa04b237fdb9f67217dab0adc request_id=r-8218 lock_wait_ms=4
+ts=2026-08-04T14:54:38.465Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=d56fcb3d9ea917892229781db47788b8 request_id=r-8219 lock_wait_ms=10
+ts=2026-08-04T14:54:40.090Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=e0f2134aa7aae434fad00a26acbc3a56 request_id=r-8220 lock_wait_ms=11
+ts=2026-08-04T14:54:41.573Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=0fd0770d65f8aafb2ce2561e197ed73f request_id=r-8221 lock_wait_ms=26
+ts=2026-08-04T14:54:42.543Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=9ca336f1f798657bdd2634ad1a52fd88 request_id=r-8222 lock_wait_ms=1
+ts=2026-08-04T14:54:44.091Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=6c8723582ddef6b388e2d586a5ef8348 request_id=r-8223 lock_wait_ms=16
+ts=2026-08-04T14:54:45.178Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=821e058ae081b241f326e62db4612be3 request_id=r-8224 lock_wait_ms=3
+ts=2026-08-04T14:54:46.342Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=84b940b854c90ce2e6e07bdd02fd3786 request_id=r-8225 lock_wait_ms=15
+ts=2026-08-04T14:54:48.004Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c468b03b2b5b50efb17f5fdb9c6bba43 request_id=r-8226 lock_wait_ms=24
+ts=2026-08-04T14:54:49.494Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=36b3bb1faf4d1d07e9d4de54dc374fce request_id=r-8227 lock_wait_ms=25
+ts=2026-08-04T14:54:50.916Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=55080a66aa413850a5d25aaeeaaa5aca request_id=r-8228 lock_wait_ms=30
+ts=2026-08-04T14:54:52.676Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ef0bef15d9e9f0ed85c33142667b91e6 request_id=r-8229 lock_wait_ms=30
+ts=2026-08-04T14:54:54.568Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=cf567a753a8052a4610e71c4a2ec28ad request_id=r-8230 lock_wait_ms=13
+ts=2026-08-04T14:54:56.079Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=1145c9ff18da69f0ab844f7f9ad9a920 request_id=r-8231 lock_wait_ms=30
+ts=2026-08-04T14:54:57.396Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=88daedd72e415b72f866db8a2c96f63f request_id=r-8232 lock_wait_ms=24
+ts=2026-08-04T14:54:58.996Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=bedabb1770388845ab0e162a1809a48e request_id=r-8233 lock_wait_ms=20
+ts=2026-08-04T14:55:00.640Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=ac4bd893261a73c65567ac7671c666ae request_id=r-8234 lock_wait_ms=24
+ts=2026-08-04T14:55:01.917Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=12ac181acdfa4b8455025f59f9777410 request_id=r-8235 lock_wait_ms=10
+ts=2026-08-04T14:55:03.600Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=3140e1c3697e83556bcf7cb4f53e57da request_id=r-8236 lock_wait_ms=23
+ts=2026-08-04T14:55:04.621Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=77c4b6f814d32e2e048187eac2dd9a07 request_id=r-8237 lock_wait_ms=21
+ts=2026-08-04T14:55:05.773Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=fd93904f4e85a8c344e35d2e16ec8739 request_id=r-8238 lock_wait_ms=1
+ts=2026-08-04T14:55:07.364Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=0ef3b81abc727e7cf4ceecb2e173c50d request_id=r-8239 lock_wait_ms=11
+ts=2026-08-04T14:55:09.117Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=b4160abc5faf1e9d1c786d237d4dccce request_id=r-8240 lock_wait_ms=15
+ts=2026-08-04T14:55:10.047Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=e010365894db6b8a0eb9adabf05542cd request_id=r-8241 lock_wait_ms=11
+ts=2026-08-04T14:55:11.043Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=f78af772cbf52a1b1ab7ec111ab28efa request_id=r-8242 lock_wait_ms=24
+ts=2026-08-04T14:55:11.867Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=44b592a2f750c2a30d4877c0da55e1bd request_id=r-8243 lock_wait_ms=4
+ts=2026-08-04T14:55:12.744Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=099441dcbcf4abde38d02f9206991c6c request_id=r-8244 lock_wait_ms=19
+ts=2026-08-04T14:55:13.514Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=d9408913c54b18875e7859ed7f753c00 request_id=r-8245 lock_wait_ms=30
+ts=2026-08-04T14:55:14.478Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=2be43dc9b6bf043bac49c213ab710d76 request_id=r-8246 lock_wait_ms=28
+ts=2026-08-04T14:55:16.272Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=78814ec68ac059b55a5214299c049a83 request_id=r-8247 lock_wait_ms=29
+ts=2026-08-04T14:55:17.926Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=4472c85ce7631e6de98fdd16ddd5c66c request_id=r-8248 lock_wait_ms=20
+ts=2026-08-04T14:55:19.541Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c6dafad5ea7f6fa03b32b0946a021284 request_id=r-8249 lock_wait_ms=24
+ts=2026-08-04T14:55:20.965Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=fdc1d7ca25bbc4cc245a321342269303 request_id=r-8250 lock_wait_ms=25
+ts=2026-08-04T14:55:22.561Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=acd6d54043444f5d404a355b8a44d1cc request_id=r-8251 lock_wait_ms=21
+ts=2026-08-04T14:55:23.847Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=4e4f9ef979f8fa748ff719b0e817652f request_id=r-8252 lock_wait_ms=24
+ts=2026-08-04T14:55:25.260Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=dbac94174baedf200023137cf7159c9d request_id=r-8253 lock_wait_ms=8
+ts=2026-08-04T14:55:26.915Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b0413146c2a7c745692ca9680b34ea80 request_id=r-8254 lock_wait_ms=14
+ts=2026-08-04T14:55:28.815Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=ba386161bb94f57ba13e9e76302894a5 request_id=r-8255 lock_wait_ms=16
+ts=2026-08-04T14:55:29.730Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=035f9c5d76f6ef92b0bfa818df73a2c4 request_id=r-8256 lock_wait_ms=22
+ts=2026-08-04T14:55:30.672Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=7c52ca89b592b4c358a73fe4e28f36b9 request_id=r-8257 lock_wait_ms=22
+ts=2026-08-04T14:55:32.526Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=4ee596e71abe7b933722cf32f2f50047 request_id=r-8258 lock_wait_ms=10
+ts=2026-08-04T14:55:33.827Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=ed1d9ca6107eab1dea0cdc80928e4c40 request_id=r-8259 lock_wait_ms=11
+ts=2026-08-04T14:55:35.092Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=78174fe4b8ab24d055c5fe7ed6277422 request_id=r-8260 lock_wait_ms=29
+ts=2026-08-04T14:55:36.254Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=02d133d209998816f8b17ef38d2c2e99 request_id=r-8261 lock_wait_ms=9
+ts=2026-08-04T14:55:37.630Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=053f9b3ccc44abf9f18c91678c357240 request_id=r-8262 lock_wait_ms=10
+ts=2026-08-04T14:55:38.400Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=5ef4a21a560b69a7c2e4104fdcb53188 request_id=r-8263 lock_wait_ms=20
+ts=2026-08-04T14:55:39.592Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=fc02d0adefca252f1e8427b0f0e6f35d request_id=r-8264 lock_wait_ms=27
+ts=2026-08-04T14:55:40.620Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=74f3f49eb225ab889c49d683b8f577a9 request_id=r-8265 lock_wait_ms=21
+ts=2026-08-04T14:55:42.406Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=3ebb8be5017d6c06ec4bad91ab4461ff request_id=r-8266 lock_wait_ms=11
+ts=2026-08-04T14:55:43.861Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=dede0c6eaa5cbd7ebc30f9502f3e9582 request_id=r-8267 lock_wait_ms=14
+ts=2026-08-04T14:55:44.648Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=3a2abda84fa0279418e46f5666c7dd73 request_id=r-8268 lock_wait_ms=5
+ts=2026-08-04T14:55:45.568Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=e7d2b7fae9c9a782223de07a01ddb733 request_id=r-8269 lock_wait_ms=23
+ts=2026-08-04T14:55:46.470Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=aac5ab0dff5087420f3ae1562591aae5 request_id=r-8270 lock_wait_ms=18
+ts=2026-08-04T14:55:48.106Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=30dd762e0dc03bd07725ee5d5b363628 request_id=r-8271 lock_wait_ms=15
+ts=2026-08-04T14:55:49.252Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=f92766231089fda21814686f22988dbe request_id=r-8272 lock_wait_ms=11
+ts=2026-08-04T14:55:51.126Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=57ef6428b3c4d6267c134c8f2e1b2681 request_id=r-8273 lock_wait_ms=9
+ts=2026-08-04T14:55:52.278Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=32cf194f129475cbc6dcf5b3be8f5ccd request_id=r-8274 lock_wait_ms=24
+ts=2026-08-04T14:55:53.470Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=3bdb3b37816cd58b963677051f6cae0d request_id=r-8275 lock_wait_ms=14
+ts=2026-08-04T14:55:54.937Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=5c539629fecd4c4e9fe7bfd798632f51 request_id=r-8276 lock_wait_ms=26
+ts=2026-08-04T14:55:56.474Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=925497888fe8675012d9963a4cbb0e31 request_id=r-8277 lock_wait_ms=13
+ts=2026-08-04T14:55:57.476Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=6437268385eb1a33fc75b78d9b6816bc request_id=r-8278 lock_wait_ms=14
+ts=2026-08-04T14:55:59.337Z level=info service=inventory msg="stock reserved" sku=A-113 trace_id=b0823ba38f7fc280ed61b991f9e1d599 request_id=r-8279 lock_wait_ms=9
+ts=2026-08-04T14:56:00.889Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=f3790d9508d34ae64fd73612fd42ea40 request_id=r-8280 lock_wait_ms=5
+ts=2026-08-04T14:56:01.982Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=27443e9515a96674260158bc097e4f8f request_id=r-8281 lock_wait_ms=11
+ts=2026-08-04T14:56:02.869Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=6be6226540bf859b2f71eabc36553d2c request_id=r-8282 lock_wait_ms=4800
+ts=2026-08-04T14:56:04.131Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=6a04094713e595cb2f9889307073cf56 request_id=r-8283 lock_wait_ms=4800
+ts=2026-08-04T14:56:05.546Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=286dcd7fd09d85992779340d6d22c65f request_id=r-8284 lock_wait_ms=4800
+ts=2026-08-04T14:56:07.217Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=78c181e2b197cd563959f8358bfe6821 request_id=r-8285 lock_wait_ms=4800
+ts=2026-08-04T14:56:08.890Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=8d495b31f6798d5cd4c7494f24d8de90 request_id=r-8286 lock_wait_ms=4800
+ts=2026-08-04T14:56:10.321Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=28faadf8bd113a63f6b0173e660d2916 request_id=r-8287 lock_wait_ms=15
+ts=2026-08-04T14:56:11.969Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=a1dea853c3d3fde03b9f6850d7c97e64 request_id=r-8288 lock_wait_ms=4800
+ts=2026-08-04T14:56:13.734Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=29c6155c7f4d9d20925a3054e556661b request_id=r-8289 lock_wait_ms=3
+ts=2026-08-04T14:56:15.073Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=e557486d84adcb772f26463f3643880f request_id=r-8290 lock_wait_ms=17
+ts=2026-08-04T14:56:15.824Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=27cbe732738b882a9df2eb72c022941f request_id=r-8291 lock_wait_ms=4800
+ts=2026-08-04T14:56:17.418Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=dd6bb9a860583d70af40899ce7ed713b request_id=r-8292 lock_wait_ms=18
+ts=2026-08-04T14:56:18.456Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=1c127e33f22bd383518b1db90bbef771 request_id=r-8293 lock_wait_ms=1
+ts=2026-08-04T14:56:19.378Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=745f574b055739a81d1bec68a12d66a3 request_id=r-8294 lock_wait_ms=12
+ts=2026-08-04T14:56:20.775Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=62677bc30b31cff0e3c3231f458f886c request_id=r-8295 lock_wait_ms=4800
+ts=2026-08-04T14:56:21.986Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=5958288fc633a2b9aacabd2b8802ee1d request_id=r-8296 lock_wait_ms=7
+ts=2026-08-04T14:56:23.143Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c82569c4fd9d9bffc37f8f986f8dd59c request_id=r-8297 lock_wait_ms=4800
+ts=2026-08-04T14:56:24.527Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=2edace9def73a8bd271a7fbc0b92d9d8 request_id=r-8298 lock_wait_ms=4800
+ts=2026-08-04T14:56:25.254Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=8b5f3d47db8ad4097ab967355af8a472 request_id=r-8299 lock_wait_ms=4800
+ts=2026-08-04T14:56:26.204Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=ce14c312d2bcf213ae389bac8cdd8645 request_id=r-8300 lock_wait_ms=20
+ts=2026-08-04T14:56:27.219Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=550217b7a440ff961f121f475064e111 request_id=r-8301 lock_wait_ms=14
+ts=2026-08-04T14:56:28.314Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=3c3477cdd5c6fe5e5973289eb99bfbb0 request_id=r-8302 lock_wait_ms=4800
+ts=2026-08-04T14:56:30.127Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=c1144868990b454545dd0792acd26e36 request_id=r-8303 lock_wait_ms=26
+ts=2026-08-04T14:56:31.745Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=13cf1fab6bf436c31dd41235fa7c0623 request_id=r-8304 lock_wait_ms=4800
+ts=2026-08-04T14:56:32.496Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=00a6880f745cd30ef6ca2ef337e49a79 request_id=r-8305 lock_wait_ms=20
+ts=2026-08-04T14:56:33.446Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=646d18b550e7bc23deae654a981a4b7c request_id=r-8306 lock_wait_ms=16
+ts=2026-08-04T14:56:34.940Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=cd28a0be3c6fd6202e43391e50f35e47 request_id=r-8307 lock_wait_ms=4800
+ts=2026-08-04T14:56:35.799Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=2c054d904ca77bfcca2075156dbbae7e request_id=r-8308 lock_wait_ms=4800
+ts=2026-08-04T14:56:36.585Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=8eb0bb8a9727c695ea16a6e1c862bb30 request_id=r-8309 lock_wait_ms=4800
+ts=2026-08-04T14:56:37.478Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=5ee7c11d166bbf3a916f038ff5dfbc31 request_id=r-8310 lock_wait_ms=4800
+ts=2026-08-04T14:56:38.364Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=1c312892cc180b278609f521a2ef5ff2 request_id=r-8311 lock_wait_ms=4800
+ts=2026-08-04T14:56:39.349Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=2cb81481911ccadffd34bceb39fe87d9 request_id=r-8312 lock_wait_ms=21
+ts=2026-08-04T14:56:40.990Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=b7b2892145deebef6447b18fb1c6833f request_id=r-8313 lock_wait_ms=20
+ts=2026-08-04T14:56:42.214Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=0dff7c781a366e95818a2c356714b819 request_id=r-8314 lock_wait_ms=4800
+ts=2026-08-04T14:56:43.359Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=95eaf40fdadfb78314e1c948f0b38c31 request_id=r-8315 lock_wait_ms=12
+ts=2026-08-04T14:56:44.910Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=a40ac2e9d92f5ac86c9ff408537af261 request_id=r-8316 lock_wait_ms=4800
+ts=2026-08-04T14:56:46.717Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=1d0a9fb4b848fe523efa637714edfb22 request_id=r-8317 lock_wait_ms=26
+ts=2026-08-04T14:56:48.079Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=f770d69fa5e15183fdea5e950576e7e2 request_id=r-8318 lock_wait_ms=23
+ts=2026-08-04T14:56:49.018Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=18a89fbf57c7ff0ed5919754bb036d37 request_id=r-8319 lock_wait_ms=7
+ts=2026-08-04T14:56:50.227Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=a4e44e489640a9d4a08d5fe4fe45d998 request_id=r-8320 lock_wait_ms=4800
+ts=2026-08-04T14:56:51.918Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=5660ef2550ba87136772ccf338a1f227 request_id=r-8321 lock_wait_ms=1
+ts=2026-08-04T14:56:53.495Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=5d0b6d233017c9ab79c56e836b0c9a1d request_id=r-8322 lock_wait_ms=27
+ts=2026-08-04T14:56:54.326Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=12a795a2d0b71f663093c549553449b7 request_id=r-8323 lock_wait_ms=27
+ts=2026-08-04T14:56:55.073Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=b9e69ae37b39907c6f9bc6ada9478585 request_id=r-8324 lock_wait_ms=29
+ts=2026-08-04T14:56:56.397Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=ee2ecc11a4055b2ff9c618d0307a6db6 request_id=r-8325 lock_wait_ms=30
+ts=2026-08-04T14:56:58.129Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=039a00c5b7cd3131b14f8d58d902d961 request_id=r-8326 lock_wait_ms=26
+ts=2026-08-04T14:56:58.973Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=280b2118edc9673d6e0329c945ab865a request_id=r-8327 lock_wait_ms=8
+ts=2026-08-04T14:57:00.401Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=965c9885932e5aec320f159dccdfb8d6 request_id=r-8328 lock_wait_ms=19
+ts=2026-08-04T14:57:01.529Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=aad557b1e42fb49a4eb4dc5da1ff1d50 request_id=r-8329 lock_wait_ms=4800
+ts=2026-08-04T14:57:03.301Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=7db2934b8206288972625979ea527dcb request_id=r-8330 lock_wait_ms=27
+ts=2026-08-04T14:57:05.145Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=9ef164faf7c2cbdd0b5d5b1a444a222e request_id=r-8331 lock_wait_ms=7
+ts=2026-08-04T14:57:06.509Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=bb14f90843fa380eebf21b3262fa21e0 request_id=r-8332 lock_wait_ms=5
+ts=2026-08-04T14:57:08.313Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=41f10a2c5fa78468f5ac2061ed604045 request_id=r-8333 lock_wait_ms=30
+ts=2026-08-04T14:57:10.172Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=b85436bcbe69f27529fa5240f039604c request_id=r-8334 lock_wait_ms=4800
+ts=2026-08-04T14:57:11.047Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=030de177eb34f03e72860ad665534430 request_id=r-8335 lock_wait_ms=4800
+ts=2026-08-04T14:57:11.939Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=16fd3872bb16a8b723fe3976bd2da3bd request_id=r-8336 lock_wait_ms=4800
+ts=2026-08-04T14:57:12.859Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=2c56fa100087b68e41080ec1f2d248a0 request_id=r-8337 lock_wait_ms=21
+ts=2026-08-04T14:57:13.742Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=5088e887563509cd98990383f6b50773 request_id=r-8338 lock_wait_ms=13
+ts=2026-08-04T14:57:15.020Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=a4ac492c98b601ed7baab80c181f0681 request_id=r-8339 lock_wait_ms=20
+ts=2026-08-04T14:57:16.828Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=08a1ac831af093443fbbbdd4417d9f3e request_id=r-8340 lock_wait_ms=4800
+ts=2026-08-04T14:57:18.437Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c392dc4d050a31889267740d81cd1bc5 request_id=r-8341 lock_wait_ms=28
+ts=2026-08-04T14:57:19.579Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=152d467c75cf7b93ac9442bdcc89ca37 request_id=r-8342 lock_wait_ms=26
+ts=2026-08-04T14:57:20.536Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=6c4e1f3d9ba51057e1990b40b452c778 request_id=r-8343 lock_wait_ms=26
+ts=2026-08-04T14:57:21.406Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=37cce9c1c547e522a42605b7536e9fa3 request_id=r-8344 lock_wait_ms=4800
+ts=2026-08-04T14:57:22.173Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=2537d5196c89242ce3a16ad13d24bfb5 request_id=r-8345 lock_wait_ms=25
+ts=2026-08-04T14:57:23.324Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=bc1cd2fcd76fe26ab1fed550dc5d17af request_id=r-8346 lock_wait_ms=4800
+ts=2026-08-04T14:57:24.174Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c2a99158d976e910fa313120a5643d5f request_id=r-8347 lock_wait_ms=4800
+ts=2026-08-04T14:57:25.304Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=140691fa618c63929ae936496dd983ab request_id=r-8348 lock_wait_ms=29
+ts=2026-08-04T14:57:26.850Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=8a5a070ab486961e0a5ede9242435756 request_id=r-8349 lock_wait_ms=2
+ts=2026-08-04T14:57:27.682Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=ed4eae22ab3e18347caa8ad45ae55fa4 request_id=r-8350 lock_wait_ms=4800
+ts=2026-08-04T14:57:29.545Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=dff2547d00b6080367c0ee9b52b7b76a request_id=r-8351 lock_wait_ms=16
+ts=2026-08-04T14:57:31.324Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=d8eac338bb2a027e1123ae0e98ea9a05 request_id=r-8352 lock_wait_ms=5
+ts=2026-08-04T14:57:32.465Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=7ff371e1c985c0cca530d46602780504 request_id=r-8353 lock_wait_ms=9
+ts=2026-08-04T14:57:33.648Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=2c35c65e57342e91dc8f2515f2d86d27 request_id=r-8354 lock_wait_ms=15
+ts=2026-08-04T14:57:34.564Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=7a466b75cf9c5f4a9939f4c4942048ff request_id=r-8355 lock_wait_ms=16
+ts=2026-08-04T14:57:36.236Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=60a0e52f0fec0c98fdb80e2f1e225606 request_id=r-8356 lock_wait_ms=4800
+ts=2026-08-04T14:57:37.134Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=6f866b3ccec01db93c967fd819983911 request_id=r-8357 lock_wait_ms=4800
+ts=2026-08-04T14:57:38.183Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=f2fe702680d20589414862619889c84c request_id=r-8358 lock_wait_ms=5
+ts=2026-08-04T14:57:40.082Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=785bae63df0189ca744ed4681e036139 request_id=r-8359 lock_wait_ms=4800
+ts=2026-08-04T14:57:40.863Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=67703fd0084dc711d7ff9777434d1e12 request_id=r-8360 lock_wait_ms=4800
+ts=2026-08-04T14:57:42.063Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=85314f7169f6291f16a598933fbd18f6 request_id=r-8361 lock_wait_ms=21
+ts=2026-08-04T14:57:43.356Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=2b0bf111be356c2e11d4b47d0533263c request_id=r-8362 lock_wait_ms=6
+ts=2026-08-04T14:57:45.135Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=3a1199a70c6f9ce11b7d5346b7f2d6bb request_id=r-8363 lock_wait_ms=8
+ts=2026-08-04T14:57:46.975Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=041867c8484e337e9e4d1487dc1231aa request_id=r-8364 lock_wait_ms=30
+ts=2026-08-04T14:57:48.805Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=ae5db624fdc947faf1f2e88d1645efa6 request_id=r-8365 lock_wait_ms=2
+ts=2026-08-04T14:57:49.530Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=5e9c4b08fc1ce50570f0e7b08c7165b9 request_id=r-8366 lock_wait_ms=4800
+ts=2026-08-04T14:57:51.236Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=15eec5f1559c94ba2f028cf05d10b284 request_id=r-8367 lock_wait_ms=4800
+ts=2026-08-04T14:57:52.822Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=d10906f694a57c7254a1121132e426d5 request_id=r-8368 lock_wait_ms=4800
+ts=2026-08-04T14:57:54.059Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=0ed678f6c57b9f10c5f3267e594a3390 request_id=r-8369 lock_wait_ms=4800
+ts=2026-08-04T14:57:55.784Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=ac5fabb5f24c436cee2a1e8ad7a6800a request_id=r-8370 lock_wait_ms=4800
+ts=2026-08-04T14:57:56.564Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=3ec5adb681d08fda8fca4b557b5a08cf request_id=r-8371 lock_wait_ms=4800
+ts=2026-08-04T14:57:58.459Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=12f140fdf7f688302ee014818303c9b0 request_id=r-8372 lock_wait_ms=23
+ts=2026-08-04T14:58:00.109Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=165830f0f35157f602c1c34c4300efc1 request_id=r-8373 lock_wait_ms=4800
+ts=2026-08-04T14:58:00.852Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=45a7483469e99ec7ec2925409527d04d request_id=r-8374 lock_wait_ms=4800
+ts=2026-08-04T14:58:02.104Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=0f05f815db350d7b065538b3decbd712 request_id=r-8375 lock_wait_ms=1
+ts=2026-08-04T14:58:03.172Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=1023d19e1f237a4e307bd419c5737ad2 request_id=r-8376 lock_wait_ms=23
+ts=2026-08-04T14:58:03.876Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=71641285bb1760d8f027d9fcecdb430a request_id=r-8377 lock_wait_ms=5
+ts=2026-08-04T14:58:05.601Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c74c25b8a31daba42ade3cc3b2e239a0 request_id=r-8378 lock_wait_ms=4800
+ts=2026-08-04T14:58:06.499Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=1ccdfcc90ea071bcd1efb0311132bc63 request_id=r-8379 lock_wait_ms=4800
+ts=2026-08-04T14:58:07.816Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=35836286a505bdc19e444c28007ad5ab request_id=r-8380 lock_wait_ms=25
+ts=2026-08-04T14:58:08.650Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=fdbd35c1dee0a5ab6990afd0e4367289 request_id=r-8381 lock_wait_ms=22
+ts=2026-08-04T14:58:09.376Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=850dc55f111cf6dd3bb065136d7db385 request_id=r-8382 lock_wait_ms=4800
+ts=2026-08-04T14:58:10.163Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=1f4eb218d16768cb66b4425c74115e8e request_id=r-8383 lock_wait_ms=4800
+ts=2026-08-04T14:58:11.437Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=7c5ab171b2721f44aad1aecbce4703a5 request_id=r-8384 lock_wait_ms=5
+ts=2026-08-04T14:58:13.240Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=e3521aab93e6f2174a4c98cb148bb00c request_id=r-8385 lock_wait_ms=4800
+ts=2026-08-04T14:58:14.264Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=ee0bf5bf2fb2ca23aacc66d70ff34c10 request_id=r-8386 lock_wait_ms=23
+ts=2026-08-04T14:58:15.280Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=9014a3a95deca0ee8dcdeddeb3a5e69d request_id=r-8387 lock_wait_ms=19
+ts=2026-08-04T14:58:16.177Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=ff08704ae365b9a5b2a1dd48b662113d request_id=r-8388 lock_wait_ms=4800
+ts=2026-08-04T14:58:16.940Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=1f749c4fdb66edbac934d94e77bba43d request_id=r-8389 lock_wait_ms=4800
+ts=2026-08-04T14:58:18.330Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c0679fc77c99eb0950a61fbe8c99a0d6 request_id=r-8390 lock_wait_ms=30
+ts=2026-08-04T14:58:19.563Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=272b024ff8448be864e766d32b8b7cc6 request_id=r-8391 lock_wait_ms=4800
+ts=2026-08-04T14:58:20.647Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c5b516a47d409c684ad6ee42dd5a7252 request_id=r-8392 lock_wait_ms=4800
+ts=2026-08-04T14:58:21.542Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=52097142c1d4ac191c71f89bd7910326 request_id=r-8393 lock_wait_ms=4800
+ts=2026-08-04T14:58:22.560Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=7846ec0b1a2336ea04effea973a236a5 request_id=r-8394 lock_wait_ms=4800
+ts=2026-08-04T14:58:23.929Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=02f7ae8d9201b01c63f2a50b1f12461f request_id=r-8395 lock_wait_ms=14
+ts=2026-08-04T14:58:25.681Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c90cbf1b1389d9d99ddc6403d1e9c71f request_id=r-8396 lock_wait_ms=4800
+ts=2026-08-04T14:58:27.538Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=8082a5bc58c7036db3fdfed7863594b1 request_id=r-8397 lock_wait_ms=20
+ts=2026-08-04T14:58:28.443Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=7e50f8ed94017e124c7c5f02952af3fa request_id=r-8398 lock_wait_ms=4800
+ts=2026-08-04T14:58:29.833Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=8fa03c2c33a5543073506beaee857098 request_id=r-8399 lock_wait_ms=4800
+ts=2026-08-04T14:58:30.778Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=73e1748793309c7d2e25013f63cd6390 request_id=r-8400 lock_wait_ms=4800
+ts=2026-08-04T14:58:31.854Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=ddd468dd483d79507b14ce909f8242ff request_id=r-8401 lock_wait_ms=4800
+ts=2026-08-04T14:58:32.737Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=16ffbe806213c0a1766c9bd25586716f request_id=r-8402 lock_wait_ms=12
+ts=2026-08-04T14:58:33.967Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=65953fb7eddebab5e35b4996258ef4b5 request_id=r-8403 lock_wait_ms=4800
+ts=2026-08-04T14:58:35.372Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=abb528a2a78941b5fd2f5b4f097cb42e request_id=r-8404 lock_wait_ms=29
+ts=2026-08-04T14:58:36.269Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=3774ca60f9437e97521031225cb66f74 request_id=r-8405 lock_wait_ms=19
+ts=2026-08-04T14:58:36.977Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=73ccaf247508787bea8a96cc4517ac01 request_id=r-8406 lock_wait_ms=4800
+ts=2026-08-04T14:58:37.729Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=aff93564beaaa0e98643b7761a1902f0 request_id=r-8407 lock_wait_ms=4800
+ts=2026-08-04T14:58:39.592Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=d77bfc7e20a3d237928aa7d7be3b7e2e request_id=r-8408 lock_wait_ms=4800
+ts=2026-08-04T14:58:40.709Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=f0c929637c9fa0c6d292ea135ee9c5b6 request_id=r-8409 lock_wait_ms=4800
+ts=2026-08-04T14:58:41.890Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=d19361c2fcaeb4fcffc0730a6d64bd04 request_id=r-8410 lock_wait_ms=4800
+ts=2026-08-04T14:58:43.156Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=b7ef4624690ad48a8048f5e88c970c27 request_id=r-8411 lock_wait_ms=2
+ts=2026-08-04T14:58:44.034Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=7847a29d3a77d560e2ecc60c9d393b15 request_id=r-8412 lock_wait_ms=4800
+ts=2026-08-04T14:58:45.907Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=7814fb28777dc05228ce931396b55d27 request_id=r-8413 lock_wait_ms=4800
+ts=2026-08-04T14:58:46.646Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=c181505c4eea0f9444fdb4b032e1fa17 request_id=r-8414 lock_wait_ms=10
+ts=2026-08-04T14:58:47.968Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=91703323cffc34564f629f6c568851d9 request_id=r-8415 lock_wait_ms=24
+ts=2026-08-04T14:58:49.462Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=b1c4e23eba81f6379bdd948dc2dd66c9 request_id=r-8416 lock_wait_ms=4800
+ts=2026-08-04T14:58:50.542Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=22683d93ca9458cd53f658230aebacdc request_id=r-8417 lock_wait_ms=4800
+ts=2026-08-04T14:58:52.237Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=8125fdb120e9ce2928645e43396d294d request_id=r-8418 lock_wait_ms=26
+ts=2026-08-04T14:58:53.513Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=03c681ba014ae998eea4f4163bbfca2d request_id=r-8419 lock_wait_ms=4800
+ts=2026-08-04T14:58:55.031Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=b664905ebe351029444cd671453ebdac request_id=r-8420 lock_wait_ms=30
+ts=2026-08-04T14:58:55.852Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=07875cbc8637c5ac950cbbbb0c3a66e0 request_id=r-8421 lock_wait_ms=4800
+ts=2026-08-04T14:58:56.996Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=d1969c469bcd294d624d6011362eaaaa request_id=r-8422 lock_wait_ms=4800
+ts=2026-08-04T14:58:58.118Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=240f2bd53d50dd5514f1d9a6a6ae774d request_id=r-8423 lock_wait_ms=1
+ts=2026-08-04T14:58:59.453Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=b5ca1238ae4b9beab1627dbac47ce926 request_id=r-8424 lock_wait_ms=4800
+ts=2026-08-04T14:59:00.722Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=d7ce4a2e087d01928f4459ecef02fd0c request_id=r-8425 lock_wait_ms=27
+ts=2026-08-04T14:59:02.434Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=7a7c7fe61da12461957e0c57bd99c35c request_id=r-8426 lock_wait_ms=4800
+ts=2026-08-04T14:59:03.445Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=c664081413376cf6b89d8760ecdf7ae0 request_id=r-8427 lock_wait_ms=22
+ts=2026-08-04T14:59:04.983Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c6f3e3c7b4f49da334df3ff309a03493 request_id=r-8428 lock_wait_ms=4800
+ts=2026-08-04T14:59:05.690Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=334df5cef4b66715c67699d625969267 request_id=r-8429 lock_wait_ms=23
+ts=2026-08-04T14:59:07.522Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=05220d89645608a9b483c0231657831f request_id=r-8430 lock_wait_ms=23
+ts=2026-08-04T14:59:08.346Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=6728db8c152774e4eb1dc8cb32868f21 request_id=r-8431 lock_wait_ms=16
+ts=2026-08-04T14:59:09.944Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=60039e7cc1268d4d4fbedb6358eba5b3 request_id=r-8432 lock_wait_ms=4800
+ts=2026-08-04T14:59:11.694Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=d5a136eee7d9800183d6180f01b27b06 request_id=r-8433 lock_wait_ms=4800
+ts=2026-08-04T14:59:13.543Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=7d7fee1d057b52cb45fc386bd172d0b5 request_id=r-8434 lock_wait_ms=14
+ts=2026-08-04T14:59:14.772Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=246b1e1ff8c75e50afd224eb808e52bd request_id=r-8435 lock_wait_ms=8
+ts=2026-08-04T14:59:16.059Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=96b07e750165c810524346c45a674eba request_id=r-8436 lock_wait_ms=5
+ts=2026-08-04T14:59:17.462Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=a7e661cab51ab664bbab79fd8d488c8b request_id=r-8437 lock_wait_ms=4800
+ts=2026-08-04T14:59:19.107Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=8b348723298e9cfbff8a9ea3374566af request_id=r-8438 lock_wait_ms=27
+ts=2026-08-04T14:59:20.604Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=ae7aeaf20386adb9f1a83c6de48fe5fe request_id=r-8439 lock_wait_ms=4800
+ts=2026-08-04T14:59:22.315Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=ae22a8da2af40a339b6296f69d303abd request_id=r-8440 lock_wait_ms=4800
+ts=2026-08-04T14:59:24.156Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=986fa944f5d7f1742751b809c5b5bcf4 request_id=r-8441 lock_wait_ms=4800
+ts=2026-08-04T14:59:25.644Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=67e1acca2634cdfb6a7d0c2908d30f5d request_id=r-8442 lock_wait_ms=4800
+ts=2026-08-04T14:59:26.882Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=1a45f746b2f9e33d8c49f0dc5a68831c request_id=r-8443 lock_wait_ms=14
+ts=2026-08-04T14:59:28.274Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=3cf1199dabbb82d62f6843b6cebfc978 request_id=r-8444 lock_wait_ms=4800
+ts=2026-08-04T14:59:29.881Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c9f07606365483ba3486dc3c520e5251 request_id=r-8445 lock_wait_ms=4800
+ts=2026-08-04T14:59:30.719Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=c49a5f48923b31683fc8d920f7fef811 request_id=r-8446 lock_wait_ms=4800
+ts=2026-08-04T14:59:32.372Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=940d86364c25e1e38e531c389999ee94 request_id=r-8447 lock_wait_ms=4800
+ts=2026-08-04T14:59:34.065Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=9cbb710d60fefea3f013d971d4d29209 request_id=r-8448 lock_wait_ms=4800
+ts=2026-08-04T14:59:35.624Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=6534e0016b2e024c68495e4b52c1696b request_id=r-8449 lock_wait_ms=4800
+ts=2026-08-04T14:59:37.311Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=321a47d38ea440e40a88081c7e7af469 request_id=r-8450 lock_wait_ms=23
+ts=2026-08-04T14:59:38.025Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=e219d3539c7bde1505e21e26c2c30481 request_id=r-8451 lock_wait_ms=4800
+ts=2026-08-04T14:59:39.514Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=feed6290ad0e9da2adec359a3ebc64ba request_id=r-8452 lock_wait_ms=2
+ts=2026-08-04T14:59:41.365Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=83811e774469ddbb24936bb82bf8277d request_id=r-8453 lock_wait_ms=1
+ts=2026-08-04T14:59:42.892Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=648f5b97381cd39c5de376ee4f55b58c request_id=r-8454 lock_wait_ms=1
+ts=2026-08-04T14:59:44.715Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=3cc0004ec69a3e29e37d7aa354163425 request_id=r-8455 lock_wait_ms=18
+ts=2026-08-04T14:59:46.597Z level=info service=inventory msg="stock reserved" sku=C-019 trace_id=7295c568dfc7fbb8fe7b2a31f56af40e request_id=r-8456 lock_wait_ms=1
+ts=2026-08-04T14:59:47.632Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=6c24528d408dbac419eb8a8b024052b5 request_id=r-8457 lock_wait_ms=1
+ts=2026-08-04T14:59:48.343Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=cc8cf8780d084c696f1651e04379cf96 request_id=r-8458 lock_wait_ms=4800
+ts=2026-08-04T14:59:49.223Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=a2bec81b7e5aecbc7d5582e4e39258f2 request_id=r-8459 lock_wait_ms=28
+ts=2026-08-04T14:59:50.524Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=3a143b5319672ff7af489e21aaac5976 request_id=r-8460 lock_wait_ms=4800
+ts=2026-08-04T14:59:51.854Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=4fc1fdd649d414b330de82e17e7e9127 request_id=r-8461 lock_wait_ms=4800
+ts=2026-08-04T14:59:52.678Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=be0dd35cc64726913d43fc1d1dfbe667 request_id=r-8462 lock_wait_ms=4800
+ts=2026-08-04T14:59:54.482Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=686ce28dd62ad591d5dface38ea91d77 request_id=r-8463 lock_wait_ms=30
+ts=2026-08-04T14:59:56.281Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=a1b39470fb16b008135f785949b54401 request_id=r-8464 lock_wait_ms=4800
+ts=2026-08-04T14:59:57.820Z level=info service=inventory msg="stock reserved" sku=B-207 trace_id=1a6ba7f3f77c046b6a4e833933d0438d request_id=r-8465 lock_wait_ms=3
+ts=2026-08-04T14:59:59.315Z level=error service=inventory msg="reserve timed out waiting for row lock" sku=A-113 trace_id=ad91a973e0a83378a0f53dd3f75e37e3 request_id=r-8466 lock_wait_ms=4800

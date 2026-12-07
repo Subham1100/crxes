@@ -8,10 +8,21 @@ it is cheap to call on every change to the file list.
 
 from typing import Annotated, Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
-from ingest import FORMATS, ROLES, FileReport, IngestResult, RedactionPolicy, SourceFile
-from ingest.limits import MAX_FILES, MAX_UPLOAD_BYTES
+from exceptions import TooManyFilesUploaded
+from ingest import (
+    FORMATS,
+    ROLES,
+    FileReport,
+    IngestResult,
+    RedactionPolicy,
+    SourceFile,
+    TooManyFiles,
+    ingest,
+    ingest_text,
+)
+from ingest.limits import MAX_FILES, MAX_PASTE_BYTES, MAX_PASTE_LINES, MAX_UPLOAD_BYTES
 
 Role = Literal[
     "frontend", "proxy", "gateway", "backend", "worker", "queue", "cache", "db", "external", "unknown"
@@ -69,6 +80,50 @@ class FileIn(BaseModel):
         )
 
 
+class LogsInput(BaseModel):
+    """What an estimate or a run reads: a bare paste, or labelled files.
+
+    `logs` is the original paste contract and stays for callers that have
+    nothing to label. `files` is what the upload UI sends — the same shape the
+    preview takes, so what the user saw previewed is exactly what runs.
+    """
+
+    logs: str | None = Field(default=None, min_length=1, max_length=MAX_PASTE_BYTES)
+    files: Annotated[list[FileIn], Field(min_length=1, max_length=MAX_FILES)] | None = None
+    redaction: RedactionOptions = Field(default_factory=RedactionOptions)
+
+    @model_validator(mode="after")
+    def _exactly_one_source(self) -> "LogsInput":
+        if (self.logs is None) == (self.files is None):
+            raise ValueError("send either `logs` or `files`, not both or neither")
+        return self
+
+    @property
+    def raw_size_bytes(self) -> int:
+        if self.logs is not None:
+            return len(self.logs.encode())
+        return sum(len(f.content.encode()) for f in self.files or [])
+
+    def run_ingest(self) -> IngestResult:
+        """Ingest at run-sized limits.
+
+        Files keep their upload byte cap, but the line budget is the paste one:
+        every entry still goes into the agents' prompt until Phase E replaces
+        that with a digest, so the token ceiling has not moved.
+        """
+        policy = self.redaction.to_policy()
+        if self.logs is not None:
+            return ingest_text(self.logs, policy=policy)
+        try:
+            return ingest(
+                [f.to_source() for f in self.files or []],
+                policy=policy,
+                max_lines=MAX_PASTE_LINES,
+            )
+        except TooManyFiles as exc:
+            raise TooManyFilesUploaded(len(self.files or [])) from exc
+
+
 class IngestRequest(BaseModel):
     files: Annotated[list[FileIn], Field(min_length=1, max_length=MAX_FILES)]
     redaction: RedactionOptions = Field(default_factory=RedactionOptions)
@@ -97,6 +152,7 @@ class FileReportOut(BaseModel):
     dropped_lines: int
     with_trace_id: int
     with_correlation_key: int
+    services: list[str]
 
     @classmethod
     def of(cls, report: FileReport) -> "FileReportOut":
@@ -120,6 +176,7 @@ class FileReportOut(BaseModel):
             dropped_lines=report.dropped_lines,
             with_trace_id=report.with_trace_id,
             with_correlation_key=report.with_correlation_key,
+            services=report.services,
         )
 
 
@@ -130,6 +187,9 @@ class RedactionOut(BaseModel):
     entries_affected: int
     #: Rule name → count. The UI lists these so the user sees what went.
     counts: dict[str, int]
+    #: Entries redaction changed, capped. Each carries `file_id` and `line_no`,
+    #: which is what lets the client line it up against the original text.
+    examples: list[dict[str, Any]] = Field(default_factory=list)
 
 
 class IngestPreviewOut(BaseModel):
@@ -167,6 +227,7 @@ class IngestPreviewOut(BaseModel):
                 total=result.redaction.total,
                 entries_affected=result.redaction.entries_affected,
                 counts=dict(result.redaction.counts),
+                examples=[e.to_dict() for e in result.redaction.examples],
             ),
             sample=[e.to_dict() for e in result.entries[:sample_limit]],
         )
@@ -178,6 +239,7 @@ __all__ = [
     "IngestPreviewOut",
     "IngestRequest",
     "LogFormat",
+    "LogsInput",
     "RedactionOptions",
     "RedactionOut",
     "Role",

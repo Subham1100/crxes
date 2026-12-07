@@ -1,0 +1,96 @@
+2026-08-04 14:55:56.000 UTC [4121] checkout@shop LOG:  statement: BEGIN
+2026-08-04 14:55:56.000 UTC [4121] checkout@shop LOG:  statement: SELECT * FROM inventory WHERE sku = 'A-113' FOR UPDATE
+2026-08-04 14:55:57.000 UTC [4121] checkout@shop LOG:  statement: UPDATE inventory_audit SET checked_at = now()  -- batch job, 2.1M rows
+2026-08-04 14:56:02.000 UTC [4130] checkout@shop LOG:  process 4130 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:56:02.000 UTC [4130] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130
+2026-08-04 14:56:06.000 UTC [4130] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:56:06.000 UTC [4130] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:56:08.000 UTC [4131] checkout@shop LOG:  process 4131 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:56:08.000 UTC [4131] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131
+2026-08-04 14:56:12.000 UTC [4131] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:56:12.000 UTC [4131] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:56:18.000 UTC [4132] checkout@shop LOG:  process 4132 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:56:18.000 UTC [4132] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132
+2026-08-04 14:56:22.000 UTC [4132] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:56:22.000 UTC [4132] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:56:32.000 UTC [4133] checkout@shop LOG:  process 4133 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:56:32.000 UTC [4133] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133
+2026-08-04 14:56:36.000 UTC [4133] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:56:36.000 UTC [4133] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:56:38.000 UTC [4134] checkout@shop LOG:  process 4134 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:56:38.000 UTC [4134] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134
+2026-08-04 14:56:42.000 UTC [4134] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:56:42.000 UTC [4134] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:56:50.000 UTC [4135] checkout@shop LOG:  process 4135 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:56:50.000 UTC [4135] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135
+2026-08-04 14:56:54.000 UTC [4135] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:56:54.000 UTC [4135] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:56:56.000 UTC [4136] checkout@shop LOG:  process 4136 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:56:56.000 UTC [4136] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136
+2026-08-04 14:57:00.000 UTC [4136] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:57:00.000 UTC [4136] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:57:09.000 UTC [4137] checkout@shop LOG:  process 4137 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:57:09.000 UTC [4137] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137
+2026-08-04 14:57:13.000 UTC [4137] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:57:13.000 UTC [4137] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:57:20.000 UTC [4138] checkout@shop LOG:  process 4138 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:57:20.000 UTC [4138] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138
+2026-08-04 14:57:24.000 UTC [4138] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:57:24.000 UTC [4138] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:57:34.000 UTC [4139] checkout@shop LOG:  process 4139 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:57:34.000 UTC [4139] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139
+2026-08-04 14:57:38.000 UTC [4139] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:57:38.000 UTC [4139] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:57:44.000 UTC [4140] checkout@shop LOG:  process 4140 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:57:44.000 UTC [4140] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140
+2026-08-04 14:57:48.000 UTC [4140] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:57:48.000 UTC [4140] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:57:57.000 UTC [4141] checkout@shop LOG:  process 4141 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:57:57.000 UTC [4141] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141
+2026-08-04 14:58:01.000 UTC [4141] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:01.000 UTC [4141] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:58:07.000 UTC [4142] checkout@shop LOG:  process 4142 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:58:07.000 UTC [4142] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142
+2026-08-04 14:58:11.000 UTC [4142] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:11.000 UTC [4142] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:58:20.000 UTC [4143] checkout@shop LOG:  process 4143 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:58:20.000 UTC [4143] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143
+2026-08-04 14:58:24.000 UTC [4143] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:24.000 UTC [4143] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:58:31.000 UTC [4144] checkout@shop LOG:  process 4144 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:58:31.000 UTC [4144] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144
+2026-08-04 14:58:35.000 UTC [4144] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:35.000 UTC [4144] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:58:44.000 UTC [4145] checkout@shop LOG:  process 4145 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:58:44.000 UTC [4145] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145
+2026-08-04 14:58:48.000 UTC [4145] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:48.000 UTC [4145] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:58:55.000 UTC [4146] checkout@shop LOG:  process 4146 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:58:55.000 UTC [4146] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146
+2026-08-04 14:58:59.000 UTC [4146] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:59.000 UTC [4146] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:59:01.000 UTC [4147] checkout@shop LOG:  process 4147 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:59:01.000 UTC [4147] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147
+2026-08-04 14:59:05.000 UTC [4147] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:59:05.000 UTC [4147] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:59:14.000 UTC [4148] checkout@shop LOG:  process 4148 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:59:14.000 UTC [4148] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148
+2026-08-04 14:59:18.000 UTC [4148] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:59:18.000 UTC [4148] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:59:26.000 UTC [4149] checkout@shop LOG:  process 4149 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:59:26.000 UTC [4149] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149
+2026-08-04 14:59:30.000 UTC [4149] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:59:30.000 UTC [4149] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:59:40.000 UTC [4150] checkout@shop LOG:  process 4150 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:59:40.000 UTC [4150] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150
+2026-08-04 14:59:44.000 UTC [4150] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:59:44.000 UTC [4150] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:59:49.000 UTC [4151] checkout@shop LOG:  process 4151 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:59:49.000 UTC [4151] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150, 4151
+2026-08-04 14:59:53.000 UTC [4151] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:59:53.000 UTC [4151] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:59:56.000 UTC [4152] checkout@shop LOG:  process 4152 still waiting for ShareLock on transaction 99812 after 1000.112 ms
+2026-08-04 14:59:56.000 UTC [4152] checkout@shop DETAIL:  Process holding the lock: 4121. Wait queue: 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150, 4151, 4152
+2026-08-04 15:00:00.000 UTC [4152] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 15:00:00.000 UTC [4152] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:59:59.000 UTC [4121] checkout@shop LOG:  duration: 243118.004 ms  statement: COMMIT

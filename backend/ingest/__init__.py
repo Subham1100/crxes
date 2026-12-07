@@ -11,6 +11,7 @@ Deterministic and side-effect free. Same bytes in, same entries out, no network
 and no model.
 """
 
+from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Sequence
@@ -59,6 +60,10 @@ class FileReport:
     with_trace_id: int = 0
     #: Entries carrying at least one explicit join key.
     with_correlation_key: int = 0
+    #: Services the entries were attributed to, most frequent first, capped.
+    #: One name means the file is that service; several mean it interleaves
+    #: them and naming one would flatten the rest.
+    services: list[str] = field(default_factory=list)
 
 
 @dataclass(slots=True)
@@ -187,6 +192,7 @@ def ingest(
                 dropped_lines=dropped,
                 with_trace_id=sum(1 for e in entries if e.trace_id),
                 with_correlation_key=sum(1 for e in entries if e.correlation_keys),
+                services=[name for name, _ in Counter(e.service for e in entries).most_common(5)],
             )
         )
 
