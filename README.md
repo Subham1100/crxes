@@ -16,10 +16,19 @@ machine by another project, so crxes uses shifted ports:
 | Backend  | 8002 |
 | Frontend | 3002 |
 
-## Setup
+## Running locally
 
 The backend and its datastores run in Docker. The frontend runs on the host,
 where Fast Refresh is faster than it would be through a bind-mounted container.
+
+### Prerequisites
+
+- Docker with Compose v2 (`docker compose`, not `docker-compose`)
+- Node.js 18.17+ and npm (Next.js 14)
+- Python 3.12, only to run the backend natively, run tests, or generate the
+  sample logs
+- An Anthropic API key, only to run analyses. Ingest preview, the cost
+  estimate's fallback and the test suite work without one.
 
 ### 1. Secrets
 
@@ -31,6 +40,17 @@ without `backend/.env`.
 cp backend/.env.example backend/.env
 cp frontend/.env.example frontend/.env.local
 ```
+
+At minimum set these:
+
+| File                   | Variable                    | Value                                  |
+| ---------------------- | --------------------------- | -------------------------------------- |
+| `backend/.env`         | `NEXTAUTH_SECRET`           | `openssl rand -base64 32`              |
+| `frontend/.env.local`  | `NEXTAUTH_SECRET`           | the **same** value as the backend      |
+| `backend/.env`         | `CREDENTIAL_ENCRYPTION_KEY` | a Fernet key (see below)               |
+| `backend/.env`         | `ANTHROPIC_API_KEY`         | your key, to run analyses              |
+
+`RESEND_API_KEY` and the OAuth variables can stay as placeholders for now.
 
 ### 2. Backend, Postgres, Redis
 
@@ -58,6 +78,25 @@ npm run dev
 
 Verify: `curl localhost:8002/api/health/` → `{"status":"ok","database":"ok"}`,
 and http://localhost:3002 serves the landing page.
+
+### 4. Try it with the sample logs
+
+```bash
+python3 samples/generate_ingest_logs.py   # writes samples/ingest/ (stdlib only, no venv needed)
+```
+
+1. Sign up at http://localhost:3002/signup, then open http://localhost:3002/analyze.
+2. Open the **Upload files** tab and drop in every file directly under
+   `samples/ingest/` (not the subfolders). **Load sample files** gives you a
+   smaller built-in set without generating anything.
+3. Each file gets a row with its detected format, service, role, timezone and
+   clock offset. The redaction panel shows before/after diffs of the secrets it
+   removed, and the sample table shows the merged, time-ordered stream.
+4. The cost estimate updates as you edit. **Run analysis** sends the same
+   files, with your labels, to the agents.
+
+`samples/README.md` describes the incident in the logs, what each file
+exercises, and the edge-case files to add one at a time.
 
 ## Everyday commands
 
@@ -170,6 +209,31 @@ because they are a correlation key more often than they are PII.
 Preview persists nothing and calls no model, so the UI can re-run it on every
 change to the file list — rename a service, fix a timezone, flip a rule.
 
+### Upload UI
+
+`/analyze` takes a paste or one file per service. Files dropped on the paste box
+become uploads. Each file row shows what ingest detected and lets you override
+it:
+
+- **Format**: the detected parser and its confidence, flagged when it is low.
+- **Service**: prefilled only when every entry in the file came from one
+  service (`services` on the file report); a file that interleaves several keeps
+  them.
+- **Role**: guessed from filename tokens (`nginx` → proxy, `pg` → db), then
+  from the detected format (CLF → proxy, postgres → db). A role you pick is
+  never overridden.
+- **Timezone / offset**: an IANA zone for timestamps without one, and a clock
+  correction like `-2h` or `+1h30m` (±24h) for a file flagged with skew.
+
+The redaction panel toggles each rule served by `/api/ingest/formats` and shows
+up to 50 changed entries next to their original lines. The preview re-runs
+400 ms after the last edit and cancels any request still in flight.
+
+`POST /api/analyses` and `/estimate` accept either `logs` (a paste) or `files`
+(the same shape preview takes) plus `redaction`, never both. That way what you
+previewed is exactly what is priced and run. File runs are held to the paste
+line budget, since every entry still goes into the prompt until Phase E.
+
 **Throughput** is ~20k lines/s single-threaded (~2.5 MB/s), measured over 200k
 lines. Redaction is about two thirds of that: one regex alternation scan per
 entry, which is already the floor after the containment shortcut in
@@ -182,7 +246,7 @@ in a request.
 ```bash
 cd backend
 pip install -r requirements.txt -r requirements-dev.txt
-pytest                    # 152 tests, ~1s
+pytest                    # 156 tests, ~1.5s
 ruff check .
 ```
 
@@ -234,7 +298,7 @@ still billed.
 
 ## Cost
 
-Every paste is priced before it runs. The console calls
+Every paste or upload is priced before it runs. The console calls
 `POST /api/analyses/estimate` as you type, and a finished analysis reports what
 it actually cost from the token usage the API returned.
 
@@ -322,7 +386,7 @@ does the same thing, since the entrypoint upgrades before starting uvicorn.
 
 - **Phase 0 — scaffolding & contracts** ✅ two services, 5-table schema, design tokens, shared types
 - **Phase 1 — agent pipeline, run synchronously against pasted logs** ✅ four agents, log normalizer, `/analyze`
-- **Phase A — ingest** ✅ multi-file upload, format detection, 8 parsers, timezone/skew normalization, redaction
+- **Phase A — ingest** ✅ multi-file upload, format detection, 8 parsers, timezone/skew normalization, redaction, upload UI with per-file labels and redaction preview
 
 The phases below are the original build order. Phases A–E are the trace-
 reconstruction track that replaces the "paste and ask a model" approach with a
