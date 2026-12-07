@@ -26,6 +26,7 @@ from functools import lru_cache
 from typing import Any, Callable, Iterable
 
 from ingest.entry import Entry
+from ingest.limits import MAX_REDACTION_EXAMPLES
 
 #: Keys whose value is a secret regardless of what the value looks like.
 #: `token` is included; `trace_id`, `request_id` and friends deliberately are
@@ -188,6 +189,10 @@ class RedactionReport:
     #: once per entry to decide whether anything changed, and summing the dict
     #: on every one of those checks was showing up in profiles.
     total: int = 0
+    #: The first few entries redaction changed, in file order. The UI pairs
+    #: each with the original line it still holds, so the user sees an actual
+    #: before/after rather than a count they have to take on trust.
+    examples: list[Entry] = field(default_factory=list)
 
     def _add(self, rule: str, n: int = 1) -> None:
         if n:
@@ -361,7 +366,10 @@ def redact_entry(
 
 
 def redact_entries(
-    entries: Iterable[Entry], policy: RedactionPolicy | None = None
+    entries: Iterable[Entry],
+    policy: RedactionPolicy | None = None,
+    *,
+    max_examples: int = MAX_REDACTION_EXAMPLES,
 ) -> RedactionReport:
     report = RedactionReport()
     policy = policy or RedactionPolicy()
@@ -372,7 +380,8 @@ def redact_entries(
     if pattern is None:
         return report
     for entry in entries:
-        redact_entry(entry, policy, report, pattern)
+        if redact_entry(entry, policy, report, pattern) and len(report.examples) < max_examples:
+            report.examples.append(entry)
     return report
 
 

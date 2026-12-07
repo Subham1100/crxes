@@ -20,6 +20,7 @@ from db.models import User
 from exceptions import FileTooLarge, NoLogLines, TooManyFilesUploaded, UnreadableUpload
 from ingest import FORMATS, ROLES, TooManyFiles, ingest
 from ingest.limits import MAX_FILES, MAX_UPLOAD_BYTES
+from ingest.redact import RULES
 from schemas.ingest import FileIn, IngestPreviewOut, IngestRequest, RedactionOptions
 
 router = APIRouter(prefix="/api/ingest", tags=["ingest"])
@@ -27,12 +28,16 @@ router = APIRouter(prefix="/api/ingest", tags=["ingest"])
 
 @router.get("/formats")
 async def list_formats() -> dict[str, list[str]]:
-    """What the upload UI populates its dropdowns from.
+    """What the upload UI populates its dropdowns and redaction toggles from.
 
-    Served rather than hardcoded in the client so a new parser shows up in the
-    picker without a frontend release.
+    Served rather than hardcoded in the client so a new parser or rule shows
+    up in the UI without a frontend release.
     """
-    return {"formats": list(FORMATS), "roles": list(ROLES)}
+    return {
+        "formats": list(FORMATS),
+        "roles": list(ROLES),
+        "redaction_rules": [rule.name for rule in RULES],
+    }
 
 
 @router.post("/preview", response_model=IngestPreviewOut)

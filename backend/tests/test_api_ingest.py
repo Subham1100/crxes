@@ -46,6 +46,18 @@ def test_formats_endpoint_lists_parsers_and_roles(client) -> None:
     body = client.get("/api/ingest/formats").json()
     assert "postgres" in body["formats"]
     assert "db" in body["roles"]
+    assert "secret_kv" in body["redaction_rules"]
+
+
+def test_preview_reports_the_services_each_file_holds(client) -> None:
+    """The UI prefills a file's service only when the file holds just one."""
+    body = client.post(
+        "/api/ingest/preview",
+        json={"files": [{"name": "app.log", "content": PLAIN}, {"name": "pg.log", "content": POSTGRES}]},
+    ).json()
+    mixed, single = body["files"]
+    assert set(mixed["services"]) == {"api.gateway", "db.pool"}
+    assert len(single["services"]) == 1
 
 
 # --- preview -----------------------------------------------------------------
@@ -98,6 +110,10 @@ def test_preview_reports_redactions(client) -> None:
     ).json()
     assert body["redaction"]["entries_affected"] == 1
     assert "hunter2" not in json.dumps(body["sample"])
+    # The example carries the coordinates the UI lines up against the original.
+    [example] = body["redaction"]["examples"]
+    assert (example["file_id"], example["line_no"]) == ("f0", 1)
+    assert "hunter2" not in example["raw"]
 
 
 def test_preview_honours_a_format_override(client) -> None:
@@ -252,3 +268,37 @@ def test_estimate_runs_through_the_new_ingest_phase(client, monkeypatch) -> None
     body = response.json()
     # Three lines, two entries — the stack frame folded into its error.
     assert body["log_line_count"] == 2
+
+
+@pytest.fixture
+def fake_tokens(monkeypatch) -> None:
+    async def fake_count(text: str):
+        return len(text) // 4, False
+
+    monkeypatch.setattr("api.analyses.tokens.count_tokens", fake_count)
+
+
+def test_estimate_accepts_labelled_files(client, fake_tokens) -> None:
+    """The upload UI prices exactly what it previewed — files, labels and all."""
+    response = client.post(
+        "/api/analyses/estimate",
+        json={
+            "files": [
+                {"name": "api.log", "content": PLAIN, "role": "backend"},
+                {"name": "nginx.log", "content": NGINX, "role": "proxy"},
+            ],
+        },
+    )
+    assert response.status_code == 200
+    body = response.json()
+    assert body["log_line_count"] == 3
+    assert body["raw_size_bytes"] == len(PLAIN.encode()) + len(NGINX.encode())
+
+
+@pytest.mark.parametrize(
+    "payload",
+    [{}, {"logs": PLAIN, "files": [{"name": "a.log", "content": PLAIN}]}],
+    ids=["neither", "both"],
+)
+def test_estimate_wants_exactly_one_of_logs_or_files(client, fake_tokens, payload) -> None:
+    assert client.post("/api/analyses/estimate", json=payload).status_code == 422

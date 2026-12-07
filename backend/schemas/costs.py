@@ -6,10 +6,10 @@ derived and which of them are calibrated rather than computed.
 
 from typing import TYPE_CHECKING
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel
 
 from core import pricing
-from ingest.limits import MAX_PASTE_BYTES
+from schemas.ingest import LogsInput
 
 if TYPE_CHECKING:
     # Type-only: `core.cost` reaches into `agents.pipeline`, which imports this
@@ -17,8 +17,8 @@ if TYPE_CHECKING:
     from core import cost
 
 
-class EstimateRequest(BaseModel):
-    logs: str = Field(min_length=1, max_length=MAX_PASTE_BYTES)
+class EstimateRequest(LogsInput):
+    pass
 
 
 class StageCostOut(BaseModel):

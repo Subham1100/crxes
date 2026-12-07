@@ -1,16 +1,45 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 import { AnalysisReport } from "@/components/analysis-report";
 import { CostEstimatePanel } from "@/components/cost-estimate";
+import { LABEL, Note, formatBytes } from "@/components/ingest/controls";
+import { EntrySample } from "@/components/ingest/entry-sample";
+import { FileDrop } from "@/components/ingest/file-drop";
+import { FileRow, TimeZoneList } from "@/components/ingest/file-row";
+import { IngestSummary } from "@/components/ingest/ingest-summary";
+import { RedactionPanel } from "@/components/ingest/redaction-panel";
 import { API_URL, errorMessage } from "@/lib/api";
-import { AGENTS, type AnalysisDetail, type CostEstimate } from "@/lib/types";
-
-/** Long enough that typing doesn't fire a request per keystroke. */
-const ESTIMATE_DEBOUNCE_MS = 500;
+import {
+  type DraftSet,
+  type FileDraft,
+  FORMAT_ROLE,
+  MAX_FILES,
+  MAX_FILE_BYTES,
+  newDraft,
+  runBody,
+  useCostEstimate,
+  useIngestOptions,
+  useIngestPreview,
+} from "@/lib/ingest";
+import {
+  AGENTS,
+  type AnalysisDetail,
+  type IngestFileReport,
+  type RedactionOptions,
+  type ServiceRole,
+} from "@/lib/types";
 
 const AGENT_COLORS = ["var(--agent-1)", "var(--agent-2)", "var(--agent-3)", "var(--agent-4)"];
+
+/** The API's defaults, spelled out so the rule toggles have something to flip. */
+const DEFAULT_REDACTION: RedactionOptions = {
+  enabled: true,
+  redact_ips: false,
+  redact_cards: true,
+  disabled_rules: [],
+};
 
 const SAMPLE = `2026-08-04T14:58:11.004Z INFO  [api.gateway] request complete path=/checkout status=200 duration=142ms
 2026-08-04T14:58:12.881Z WARN  [db.pool] pool at 18/20 connections, wait_queue=3
@@ -29,6 +58,40 @@ const SAMPLE = `2026-08-04T14:58:11.004Z INFO  [api.gateway] request complete pa
 2026-08-04T14:58:31.560Z ERROR [db.pool] connection acquire timeout after 5000ms
 2026-08-04T14:58:31.902Z INFO  [checkout.retry] scheduling retry attempt=3 order=8831
 2026-08-04T14:58:33.007Z INFO  [metrics] heap_used=1.71GB heap_limit=2.00GB gc_pause=180ms`;
+
+/**
+ * The same incident seen from three tiers, in three formats — enough to show
+ * detection, role guessing, join keys and redaction all doing something.
+ */
+const SAMPLE_FILES: [string, string][] = [
+  [
+    "nginx-access.log",
+    `10.0.0.4 - - [04/Aug/2026:14:58:11 +0000] "POST /checkout HTTP/1.1" 200 4213 "-" "Mozilla/5.0" request_id=r-8829
+10.0.0.4 - - [04/Aug/2026:14:58:14 +0000] "POST /checkout HTTP/1.1" 200 4190 "-" "Mozilla/5.0" request_id=r-8830
+10.0.0.7 - - [04/Aug/2026:14:58:21 +0000] "POST /checkout HTTP/1.1" 503 91 "-" "Mozilla/5.0" request_id=r-8831
+10.0.0.9 - - [04/Aug/2026:14:58:25 +0000] "POST /checkout HTTP/1.1" 503 91 "-" "Mozilla/5.0" request_id=r-8832
+10.0.0.4 - - [04/Aug/2026:14:58:31 +0000] "POST /checkout HTTP/1.1" 503 91 "-" "Mozilla/5.0" request_id=r-8833
+`,
+  ],
+  [
+    "checkout-api.log",
+    `2026-08-04T14:58:09.310Z INFO  [db.pool] connecting to postgres://checkout:Wint3r-Harbor-77@db-primary:5432/shop
+${SAMPLE}
+2026-08-04T14:58:33.410Z WARN  [checkout.notify] order=8831 receipt bounced for jordan.lee@example.com
+`,
+  ],
+  [
+    "postgres.log",
+    `2026-08-04 14:58:16.402 UTC [4121] checkout@shop LOG:  duration: 4210.331 ms  statement: SELECT * FROM inventory WHERE sku = 'A-113' FOR UPDATE
+2026-08-04 14:58:21.100 UTC [4121] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:21.100 UTC [4121] checkout@shop STATEMENT:  UPDATE inventory SET reserved = reserved + 1 WHERE sku = 'A-113'
+2026-08-04 14:58:24.988 UTC [4133] checkout@shop ERROR:  canceling statement due to statement timeout
+2026-08-04 14:58:31.502 UTC [4140] checkout@shop LOG:  could not obtain lock on row in relation "inventory"
+`,
+  ],
+];
+
+type Mode = "paste" | "files";
 
 function RunningState() {
   return (
@@ -54,66 +117,148 @@ function RunningState() {
   );
 }
 
-/**
- * Prices the paste as it is typed. The estimate is advisory, so a failed
- * request leaves the last good number on screen rather than raising an error
- * over something the user cannot act on.
- */
-function useCostEstimate(text: string) {
-  const [estimate, setEstimate] = useState<CostEstimate | null>(null);
-  const [pending, setPending] = useState(false);
-  const inFlight = useRef<AbortController | null>(null);
+function ModeTab({
+  mode,
+  current,
+  disabled,
+  onSelect,
+  children,
+}: {
+  mode: Mode;
+  current: Mode;
+  disabled: boolean;
+  onSelect: (mode: Mode) => void;
+  children: React.ReactNode;
+}) {
+  const active = mode === current;
+  return (
+    <button
+      type="button"
+      role="tab"
+      aria-selected={active}
+      disabled={disabled}
+      onClick={() => onSelect(mode)}
+      className={`border-b-2 pb-1.5 font-mono text-label uppercase transition disabled:opacity-50 ${
+        active
+          ? "border-[#3b82f6] text-primary"
+          : "border-transparent text-muted hover:text-secondary"
+      }`}
+    >
+      {children}
+    </button>
+  );
+}
 
-  useEffect(() => {
-    const logs = text.trim();
-    if (!logs) {
-      setEstimate(null);
-      setPending(false);
-      return;
-    }
-
-    setPending(true);
-    const timer = setTimeout(async () => {
-      inFlight.current?.abort();
-      const controller = new AbortController();
-      inFlight.current = controller;
-
-      try {
-        const res = await fetch(`${API_URL}/api/analyses/estimate`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          credentials: "include",
-          body: JSON.stringify({ logs }),
-          signal: controller.signal,
-        });
-        if (res.ok) {
-          setEstimate((await res.json()) as CostEstimate);
-        } else {
-          // 422 means nothing parsed out of the paste — there is no cost to show.
-          setEstimate(null);
-        }
-      } catch {
-        // Aborted or unreachable; the superseding request owns the state now.
-      } finally {
-        if (!controller.signal.aborted) setPending(false);
-      }
-    }, ESTIMATE_DEBOUNCE_MS);
-
-    return () => clearTimeout(timer);
-  }, [text]);
-
-  return { estimate, estimating: pending };
+function ErrorBox({ children }: { children: React.ReactNode }) {
+  return (
+    <p
+      role="alert"
+      className="rounded-lg border px-3 py-2.5"
+      style={{
+        borderColor: "var(--sev-critical)",
+        backgroundColor: "rgba(239,68,68,0.08)",
+        color: "var(--sev-critical)",
+      }}
+    >
+      {children}
+    </p>
+  );
 }
 
 export function AnalyzeConsole() {
-  const [text, setText] = useState("");
+  const [mode, setMode] = useState<Mode>("paste");
+  const [paste, setPaste] = useState<FileDraft>(() => newDraft("pasted", ""));
+  const [files, setFiles] = useState<FileDraft[]>([]);
+  const [redaction, setRedaction] = useState<RedactionOptions>(DEFAULT_REDACTION);
+  const [rejected, setRejected] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [analysis, setAnalysis] = useState<AnalysisDetail | null>(null);
-  const { estimate, estimating } = useCostEstimate(text);
+  const options = useIngestOptions();
 
-  async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  const drafts = useMemo(
+    () => (mode === "paste" ? (paste.content.trim() ? [paste] : []) : files),
+    [mode, paste, files],
+  );
+  const request = useMemo<DraftSet | null>(
+    () => (drafts.length ? { drafts, redaction } : null),
+    [drafts, redaction],
+  );
+
+  const preview = useIngestPreview(request);
+  const { data: estimate, pending: estimating } = useCostEstimate(request);
+  const current = preview.dataFor === request;
+  const stale = preview.pending || !current;
+
+  // Rows show the report from whichever preview last landed, matched by key,
+  // so editing one row doesn't blank the others while the next one runs.
+  const reports = useMemo(() => {
+    const byKey = new Map<string, IngestFileReport>();
+    preview.dataFor?.drafts.forEach((draft, i) => {
+      const report = preview.data?.files[i];
+      if (report) byKey.set(draft.key, report);
+    });
+    return byKey;
+  }, [preview.data, preview.dataFor]);
+
+  // A file whose name said nothing about its role often says it through its
+  // format — a CLF log is a proxy, a Postgres log is the database. Applied
+  // once, and never over a role the user picked.
+  useEffect(() => {
+    if (!preview.data || !preview.dataFor) return;
+    const guesses = new Map<string, ServiceRole>();
+    preview.dataFor.drafts.forEach((draft, i) => {
+      const format = preview.data?.files[i]?.format;
+      const role = format && FORMAT_ROLE[format];
+      if (role && !draft.roleChosen && draft.role === "unknown") guesses.set(draft.key, role);
+    });
+    if (!guesses.size) return;
+    setFiles((current) =>
+      current.map((f) => {
+        const role = guesses.get(f.key);
+        return role && !f.roleChosen && f.role === "unknown" ? { ...f, role } : f;
+      }),
+    );
+  }, [preview.data, preview.dataFor]);
+
+  async function addFiles(incoming: File[]) {
+    const problems: string[] = [];
+    const room = MAX_FILES - files.length;
+    const fitting = incoming.filter((file) => {
+      if (file.size <= MAX_FILE_BYTES) return true;
+      problems.push(`${file.name} is over ${formatBytes(MAX_FILE_BYTES)}.`);
+      return false;
+    });
+    if (fitting.length > room) {
+      problems.push(`Only ${MAX_FILES} files fit — ${fitting.length - room} left out.`);
+    }
+
+    const added = await Promise.all(
+      fitting.slice(0, Math.max(room, 0)).map(async (file) => newDraft(file.name, await file.text())),
+    );
+    setFiles((current) => [
+      ...current,
+      // The same file dropped twice is a slip, not two sources.
+      ...added.filter((d) => !current.some((c) => c.name === d.name && c.content === d.content)),
+    ]);
+    setRejected(problems.length ? problems.join(" ") : null);
+  }
+
+  function updateFile(key: string, patch: Partial<FileDraft>) {
+    setFiles((current) => current.map((f) => (f.key === key ? { ...f, ...patch } : f)));
+  }
+
+  function loadSample() {
+    if (mode === "paste") {
+      setPaste((p) => ({ ...newDraft("pasted", SAMPLE), key: p.key }));
+    } else {
+      setFiles(SAMPLE_FILES.map(([name, content]) => newDraft(name, content)));
+      setRejected(null);
+    }
+  }
+
+  async function onRun() {
+    if (!request) return;
     setError(null);
     setAnalysis(null);
     setPending(true);
@@ -123,7 +268,7 @@ export function AnalyzeConsole() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
-        body: JSON.stringify({ logs: text }),
+        body: JSON.stringify(runBody(request)),
       });
 
       const body = await res.json().catch(() => null);
@@ -139,65 +284,137 @@ export function AnalyzeConsole() {
     }
   }
 
-  const lineCount = text.trim() ? text.trim().split("\n").length : 0;
+  const ready = drafts.length > 0 && current && preview.data !== null && !preview.pending;
 
   return (
-    <div className="space-y-10">
-      <form onSubmit={onSubmit}>
-        <div className="flex items-end justify-between gap-4">
-          <label htmlFor="logs" className="font-mono text-label uppercase text-muted">
-            Paste logs
-          </label>
+    <div className="space-y-6">
+      <TimeZoneList />
+
+      <div>
+        <div className="flex items-end justify-between gap-4 border-b border-border">
+          <div role="tablist" aria-label="Log input" className="flex gap-5">
+            <ModeTab mode="paste" current={mode} disabled={pending} onSelect={setMode}>
+              Paste logs
+            </ModeTab>
+            <ModeTab mode="files" current={mode} disabled={pending} onSelect={setMode}>
+              Upload files{files.length > 0 && ` · ${files.length}`}
+            </ModeTab>
+          </div>
           <button
             type="button"
-            onClick={() => setText(SAMPLE)}
+            onClick={loadSample}
             disabled={pending}
-            className="font-mono text-label uppercase text-muted underline underline-offset-4 transition hover:text-secondary disabled:opacity-50"
+            className={`mb-1.5 ${LABEL} underline underline-offset-4 transition hover:text-secondary disabled:opacity-50`}
           >
-            Load a sample
+            {mode === "paste" ? "Load a sample" : "Load sample files"}
           </button>
         </div>
 
-        <textarea
-          id="logs"
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-          disabled={pending}
-          rows={14}
-          spellCheck={false}
-          placeholder={"2026-08-04T14:58:21.113Z ERROR [db.pool] connection acquire timeout…"}
-          className="mt-1.5 w-full resize-y rounded-lg border border-border bg-deep px-3.5 py-3 font-mono text-code text-primary placeholder:text-muted outline-none transition focus:border-[#3b82f6] focus:ring-1 focus:ring-[#3b82f6]/40 disabled:opacity-60"
-        />
-
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-4">
-          <p className="font-mono text-label uppercase text-muted">
-            {lineCount.toLocaleString()} {lineCount === 1 ? "line" : "lines"}
-          </p>
-          <button
-            type="submit"
-            disabled={pending || lineCount === 0}
-            className="rounded-lg bg-[#e2e8f0] px-5 py-2.5 font-medium text-[#0b1120] transition hover:bg-white disabled:cursor-not-allowed disabled:opacity-60"
-          >
-            {pending ? "Analyzing…" : "Run analysis"}
-          </button>
+        <div className="mt-4">
+          {mode === "paste" ? (
+            <textarea
+              id="logs"
+              aria-label="Paste logs"
+              value={paste.content}
+              onChange={(e) =>
+                setPaste((p) => ({
+                  ...p,
+                  content: e.target.value,
+                  bytes: new TextEncoder().encode(e.target.value).length,
+                }))
+              }
+              onDrop={(e) => {
+                // Files dropped on the paste box are meant as uploads.
+                if (e.dataTransfer.files.length === 0) return;
+                e.preventDefault();
+                setMode("files");
+                void addFiles(Array.from(e.dataTransfer.files));
+              }}
+              disabled={pending}
+              rows={12}
+              spellCheck={false}
+              placeholder={"2026-08-04T14:58:21.113Z ERROR [db.pool] connection acquire timeout…"}
+              className="w-full resize-y rounded-lg border border-border bg-deep px-3.5 py-3 font-mono text-code text-primary placeholder:text-muted outline-none transition focus:border-[#3b82f6] focus:ring-1 focus:ring-[#3b82f6]/40 disabled:opacity-60"
+            />
+          ) : (
+            <FileDrop count={files.length} disabled={pending} onFiles={(f) => void addFiles(f)} />
+          )}
         </div>
 
-        {error && (
-          <p
-            role="alert"
-            className="mt-4 rounded-lg border px-3 py-2.5"
-            style={{
-              borderColor: "var(--sev-critical)",
-              backgroundColor: "rgba(239,68,68,0.08)",
-              color: "var(--sev-critical)",
-            }}
-          >
-            {error}
-          </p>
+        {mode === "files" && rejected && (
+          <div className="mt-2">
+            <Note tone="warn">{rejected}</Note>
+          </div>
         )}
-      </form>
+      </div>
 
-      {estimate && <CostEstimatePanel estimate={estimate} stale={estimating} />}
+      {drafts.length > 0 && (
+        <ul className="space-y-3" aria-label="Files">
+          {drafts.map((draft) => (
+            <FileRow
+              key={draft.key}
+              draft={draft}
+              report={reports.get(draft.key) ?? null}
+              stale={stale}
+              options={options}
+              disabled={pending}
+              pasted={mode === "paste"}
+              onChange={(patch) =>
+                mode === "paste"
+                  ? setPaste((p) => ({ ...p, ...patch }))
+                  : updateFile(draft.key, patch)
+              }
+              onRemove={
+                mode === "files"
+                  ? () => setFiles((current) => current.filter((f) => f.key !== draft.key))
+                  : undefined
+              }
+            />
+          ))}
+        </ul>
+      )}
+
+      {preview.error && current && <ErrorBox>{preview.error}</ErrorBox>}
+
+      {preview.data && drafts.length > 0 && (
+        <>
+          <IngestSummary preview={preview.data} stale={stale} />
+          <RedactionPanel
+            summary={preview.data.redaction}
+            options={redaction}
+            rules={options.redaction_rules}
+            drafts={preview.dataFor?.drafts ?? []}
+            stale={stale}
+            disabled={pending}
+            onChange={setRedaction}
+          />
+          <EntrySample preview={preview.data} stale={stale} />
+        </>
+      )}
+
+      {estimate && drafts.length > 0 && <CostEstimatePanel estimate={estimate} stale={estimating} />}
+
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <p className={LABEL}>
+          {drafts.length === 0
+            ? "Nothing to analyze yet"
+            : preview.data
+              ? `${preview.data.entry_count.toLocaleString()} entries · redaction ${
+                  redaction.enabled ? "on" : "off"
+                }`
+              : "Reading…"}
+        </p>
+        <button
+          type="button"
+          onClick={onRun}
+          disabled={pending || !ready}
+          className="rounded-lg bg-[#e2e8f0] px-5 py-2.5 font-medium text-[#0b1120] transition hover:bg-white disabled:cursor-not-allowed disabled:opacity-60"
+        >
+          {pending ? "Analyzing…" : "Run analysis"}
+        </button>
+      </div>
+
+      {error && <ErrorBox>{error}</ErrorBox>}
 
       {pending && <RunningState />}
       {analysis && <AnalysisReport analysis={analysis} />}

@@ -1,0 +1,151 @@
+<30>Aug  4 14:50:00 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:50:30 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:51:00 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:51:30 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:52:00 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:52:30 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:53:00 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:53:30 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:54:00 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:54:30 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:55:00 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:55:30 worker-2 checkout-retry[812]: heartbeat queue_depth=0
+<30>Aug  4 14:56:00 worker-2 checkout-retry[812]: heartbeat queue_depth=70
+<30>Aug  4 14:56:30 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9080 request_id=r-8280
+<30>Aug  4 14:56:30 worker-2 checkout-retry[812]: heartbeat queue_depth=58
+<30>Aug  4 14:56:32 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9082 request_id=r-8282
+<30>Aug  4 14:56:34 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9083 request_id=r-8283
+<30>Aug  4 14:56:35 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9084 request_id=r-8284
+<30>Aug  4 14:56:37 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9085 request_id=r-8285
+<30>Aug  4 14:56:38 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9086 request_id=r-8286
+<30>Aug  4 14:56:40 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9087 request_id=r-8287
+<30>Aug  4 14:56:41 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9088 request_id=r-8288
+<30>Aug  4 14:56:45 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9091 request_id=r-8291
+<30>Aug  4 14:56:48 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9093 request_id=r-8293
+<30>Aug  4 14:56:49 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9094 request_id=r-8294
+<30>Aug  4 14:56:50 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9095 request_id=r-8295
+<30>Aug  4 14:56:53 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9097 request_id=r-8297
+<30>Aug  4 14:56:54 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9098 request_id=r-8298
+<30>Aug  4 14:56:55 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9099 request_id=r-8299
+<30>Aug  4 14:56:57 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9101 request_id=r-8301
+<30>Aug  4 14:56:58 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9102 request_id=r-8302
+<30>Aug  4 14:57:00 worker-2 checkout-retry[812]: heartbeat queue_depth=63
+<30>Aug  4 14:57:01 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9104 request_id=r-8304
+<30>Aug  4 14:57:04 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9107 request_id=r-8307
+<30>Aug  4 14:57:05 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9108 request_id=r-8308
+<30>Aug  4 14:57:06 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9109 request_id=r-8309
+<30>Aug  4 14:57:07 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9110 request_id=r-8310
+<30>Aug  4 14:57:08 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9111 request_id=r-8311
+<30>Aug  4 14:57:09 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9112 request_id=r-8312
+<30>Aug  4 14:57:10 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9113 request_id=r-8313
+<30>Aug  4 14:57:12 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9114 request_id=r-8314
+<30>Aug  4 14:57:14 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9116 request_id=r-8316
+<30>Aug  4 14:57:18 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9118 request_id=r-8318
+<30>Aug  4 14:57:20 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9120 request_id=r-8320
+<30>Aug  4 14:57:26 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9125 request_id=r-8325
+<30>Aug  4 14:57:28 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9127 request_id=r-8327
+<30>Aug  4 14:57:30 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9128 request_id=r-8328
+<30>Aug  4 14:57:30 worker-2 checkout-retry[812]: heartbeat queue_depth=81
+<30>Aug  4 14:57:31 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9129 request_id=r-8329
+<30>Aug  4 14:57:35 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9131 request_id=r-8331
+<30>Aug  4 14:57:36 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9132 request_id=r-8332
+<30>Aug  4 14:57:40 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9134 request_id=r-8334
+<30>Aug  4 14:57:41 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9135 request_id=r-8335
+<30>Aug  4 14:57:41 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9136 request_id=r-8336
+<30>Aug  4 14:57:46 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9140 request_id=r-8340
+<30>Aug  4 14:57:49 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9142 request_id=r-8342
+<30>Aug  4 14:57:50 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9143 request_id=r-8343
+<30>Aug  4 14:57:51 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9144 request_id=r-8344
+<30>Aug  4 14:57:53 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9146 request_id=r-8346
+<30>Aug  4 14:57:54 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9147 request_id=r-8347
+<30>Aug  4 14:57:57 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9150 request_id=r-8350
+<30>Aug  4 14:57:59 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9151 request_id=r-8351
+<30>Aug  4 14:58:00 worker-2 checkout-retry[812]: heartbeat queue_depth=62
+<30>Aug  4 14:58:03 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9154 request_id=r-8354
+<30>Aug  4 14:58:04 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9155 request_id=r-8355
+<30>Aug  4 14:58:06 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9156 request_id=r-8356
+<30>Aug  4 14:58:07 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9157 request_id=r-8357
+<30>Aug  4 14:58:08 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9158 request_id=r-8358
+<30>Aug  4 14:58:10 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9159 request_id=r-8359
+<30>Aug  4 14:58:10 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9160 request_id=r-8360
+<30>Aug  4 14:58:16 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9164 request_id=r-8364
+<30>Aug  4 14:58:19 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9166 request_id=r-8366
+<30>Aug  4 14:58:21 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9167 request_id=r-8367
+<30>Aug  4 14:58:22 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9168 request_id=r-8368
+<30>Aug  4 14:58:24 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9169 request_id=r-8369
+<30>Aug  4 14:58:25 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9170 request_id=r-8370
+<30>Aug  4 14:58:26 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9171 request_id=r-8371
+<30>Aug  4 14:58:30 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9173 request_id=r-8373
+<30>Aug  4 14:58:30 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9174 request_id=r-8374
+<30>Aug  4 14:58:30 worker-2 checkout-retry[812]: heartbeat queue_depth=25
+<30>Aug  4 14:58:32 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9175 request_id=r-8375
+<30>Aug  4 14:58:35 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9178 request_id=r-8378
+<30>Aug  4 14:58:36 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9179 request_id=r-8379
+<30>Aug  4 14:58:38 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9181 request_id=r-8381
+<30>Aug  4 14:58:39 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9182 request_id=r-8382
+<30>Aug  4 14:58:40 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9183 request_id=r-8383
+<30>Aug  4 14:58:41 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9184 request_id=r-8384
+<30>Aug  4 14:58:43 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9185 request_id=r-8385
+<30>Aug  4 14:58:44 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9186 request_id=r-8386
+<30>Aug  4 14:58:46 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9188 request_id=r-8388
+<30>Aug  4 14:58:46 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9189 request_id=r-8389
+<30>Aug  4 14:58:49 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9191 request_id=r-8391
+<30>Aug  4 14:58:50 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9192 request_id=r-8392
+<30>Aug  4 14:58:51 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9193 request_id=r-8393
+<30>Aug  4 14:58:52 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9194 request_id=r-8394
+<30>Aug  4 14:58:55 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9196 request_id=r-8396
+<30>Aug  4 14:58:58 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9198 request_id=r-8398
+<30>Aug  4 14:58:59 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9199 request_id=r-8399
+<30>Aug  4 14:59:00 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9200 request_id=r-8400
+<30>Aug  4 14:59:00 worker-2 checkout-retry[812]: heartbeat queue_depth=57
+<30>Aug  4 14:59:01 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9201 request_id=r-8401
+<30>Aug  4 14:59:02 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9202 request_id=r-8402
+<30>Aug  4 14:59:03 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9203 request_id=r-8403
+<30>Aug  4 14:59:06 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9206 request_id=r-8406
+<30>Aug  4 14:59:07 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9207 request_id=r-8407
+<30>Aug  4 14:59:09 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9208 request_id=r-8408
+<30>Aug  4 14:59:10 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9209 request_id=r-8409
+<30>Aug  4 14:59:11 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9210 request_id=r-8410
+<30>Aug  4 14:59:13 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9211 request_id=r-8411
+<30>Aug  4 14:59:14 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9212 request_id=r-8412
+<30>Aug  4 14:59:15 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9213 request_id=r-8413
+<30>Aug  4 14:59:16 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9214 request_id=r-8414
+<30>Aug  4 14:59:19 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9216 request_id=r-8416
+<30>Aug  4 14:59:20 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9217 request_id=r-8417
+<30>Aug  4 14:59:22 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9218 request_id=r-8418
+<30>Aug  4 14:59:23 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9219 request_id=r-8419
+<30>Aug  4 14:59:25 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9220 request_id=r-8420
+<30>Aug  4 14:59:25 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9221 request_id=r-8421
+<30>Aug  4 14:59:26 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9222 request_id=r-8422
+<30>Aug  4 14:59:29 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9224 request_id=r-8424
+<30>Aug  4 14:59:30 worker-2 checkout-retry[812]: heartbeat queue_depth=54
+<30>Aug  4 14:59:32 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9226 request_id=r-8426
+<30>Aug  4 14:59:34 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9228 request_id=r-8428
+<30>Aug  4 14:59:38 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9231 request_id=r-8431
+<30>Aug  4 14:59:39 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9232 request_id=r-8432
+<30>Aug  4 14:59:41 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9233 request_id=r-8433
+<30>Aug  4 14:59:46 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9236 request_id=r-8436
+<30>Aug  4 14:59:47 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9237 request_id=r-8437
+<30>Aug  4 14:59:50 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9239 request_id=r-8439
+<30>Aug  4 14:59:52 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9240 request_id=r-8440
+<30>Aug  4 14:59:54 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9241 request_id=r-8441
+<30>Aug  4 14:59:55 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9242 request_id=r-8442
+<30>Aug  4 14:59:56 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9243 request_id=r-8443
+<30>Aug  4 14:59:58 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9244 request_id=r-8444
+<30>Aug  4 14:59:59 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9245 request_id=r-8445
+<30>Aug  4 15:00:00 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9246 request_id=r-8446
+<30>Aug  4 15:00:02 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9247 request_id=r-8447
+<30>Aug  4 15:00:04 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9248 request_id=r-8448
+<30>Aug  4 15:00:05 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9249 request_id=r-8449
+<30>Aug  4 15:00:08 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9251 request_id=r-8451
+<30>Aug  4 15:00:14 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9255 request_id=r-8455
+<30>Aug  4 15:00:16 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9256 request_id=r-8456
+<30>Aug  4 15:00:17 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9257 request_id=r-8457
+<30>Aug  4 15:00:18 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9258 request_id=r-8458
+<30>Aug  4 15:00:20 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9260 request_id=r-8460
+<30>Aug  4 15:00:21 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9261 request_id=r-8461
+<30>Aug  4 15:00:22 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9262 request_id=r-8462
+<30>Aug  4 15:00:24 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9263 request_id=r-8463
+<30>Aug  4 15:00:26 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9264 request_id=r-8464
+<30>Aug  4 15:00:27 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9265 request_id=r-8465
+<30>Aug  4 15:00:29 worker-2 checkout-retry[812]: scheduling retry attempt=1 order=9266 request_id=r-8466

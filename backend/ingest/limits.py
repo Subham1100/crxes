@@ -33,6 +33,10 @@ DETECT_SAMPLE_LINES = 200
 #: base64 payloads land in logs and would otherwise dominate memory.
 MAX_LINE_CHARS = 64_000
 
+#: Redacted entries kept for the before/after view. Enough to show each rule
+#: firing a few times; the counts cover the rest.
+MAX_REDACTION_EXAMPLES = 50
+
 #: Lines folded into one entry as continuations (stack frames, SQL bodies).
 #: A runaway Java trace can be thousands of frames; keep the head.
 MAX_CONTINUATION_LINES = 200

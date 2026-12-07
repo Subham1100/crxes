@@ -163,7 +163,7 @@ because they are a correlation key more often than they are PII.
 
 | Route                   | Method | Purpose                                      |
 | ----------------------- | ------ | -------------------------------------------- |
-| `/api/ingest/formats`   | GET    | Formats and roles, for the upload UI pickers  |
+| `/api/ingest/formats`   | GET    | Formats, roles and redaction rules for the UI |
 | `/api/ingest/preview`   | POST   | Run the phase over JSON-supplied files        |
 | `/api/ingest/upload`    | POST   | Same, multipart, for real dumps               |
 
@@ -220,8 +220,8 @@ lands, so a mid-pipeline failure still shows the agents that did finish.
 
 | Route                          | Method | Purpose                                 |
 | ------------------------------ | ------ | --------------------------------------- |
-| `/api/analyses/estimate`       | POST   | Price a paste before running it         |
-| `/api/analyses`                | POST   | Run the pipeline against pasted logs    |
+| `/api/analyses/estimate`       | POST   | Price a paste or files before running   |
+| `/api/analyses`                | POST   | Run the pipeline on a paste or files    |
 | `/api/analyses`                | GET    | Recent analyses for the current user    |
 | `/api/analyses/{id}`           | GET    | Agent outputs + predictions             |
 | `/api/analyses/{id}/logs`      | GET    | The normalized entries the agents saw   |

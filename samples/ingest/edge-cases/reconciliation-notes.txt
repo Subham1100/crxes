@@ -1,0 +1,6 @@
+=== nightly reconciliation ===
+loaded 12044 orders
+mismatch: order 8831 reserved twice
+mismatch: order 8840 reserved twice
+skipped 3 orders with no sku
+done in 41s
